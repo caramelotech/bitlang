@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+/* Tokens do design (docs/design.md) */
+@theme {
+  --color-bg: #f5f5f2;
+  --color-surface: #ffffff;
+  --color-ink: #121417;
+  --color-ink-2: #3b4047;
+  --color-muted: #555b63;
+  --color-line: #e2e2dc;
+  --color-line-soft: #eeeee8;
+  --color-line-strong: #cfcfc8;
+  --color-accent: #d98a3d;
+  --color-accent-ink: #9a5512;
+  --color-accent-on-dark: #e39a4f;
+  --color-on-dark: #c9ccd1;
+  --color-dark-line: #2a2e34;
+  --color-ok: #2f7d4f;
+  --color-error: #b3261e;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+
+  --radius-card: 14px;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+a:hover {
+  color: var(--color-accent-ink);
+}
+
+@utility wrap {
+  @apply mx-auto box-border w-full max-w-[1200px] px-4 sm:px-8;
+}
+@utility label {
+  @apply font-mono text-xs font-semibold tracking-[0.08em] uppercase;
+}
+@utility h2 {
+  @apply font-display m-0 text-[32px] leading-[1.08] font-bold tracking-[-0.02em] sm:text-[44px];
+}
+@utility card {
+  @apply rounded-card border-line bg-surface box-border border p-6;
+}
+@utility btn {
+  @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-[10px] px-[18px] py-3 text-[15px] font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+}
+@utility btn-dark {
+  @apply btn bg-ink hover:bg-ink-2 text-white hover:text-white;
+}
+@utility btn-accent {
+  @apply btn bg-accent text-ink hover:text-ink hover:brightness-95;
+}
+@utility btn-outline {
+  @apply btn border-ink text-ink border bg-transparent hover:bg-white;
+}
+@utility bit {
+  @apply block size-[22px] rounded-[5px];
+}
+
+/* Corpo dos Bits (Markdown renderizado) */
+.prose-bit {
+  @apply text-ink-2 text-[16.5px] leading-[1.65];
+}
+.prose-bit > * + * {
+  @apply mt-4;
+}
+.prose-bit h2 {
+  @apply font-display text-ink mt-8 text-2xl font-bold tracking-[-0.01em];
+}
+.prose-bit h3 {
+  @apply font-display text-ink mt-6 text-xl font-bold;
+}
+.prose-bit strong {
+  @apply text-ink font-semibold;
+}
+.prose-bit ul {
+  @apply list-disc space-y-1.5 pl-6;
+}
+.prose-bit ol {
+  @apply list-decimal space-y-1.5 pl-6;
+}
+.prose-bit code {
+  @apply bg-surface border-line rounded border px-1.5 py-0.5 font-mono text-[0.9em];
+}
+.prose-bit table {
+  @apply bg-surface border-line block w-full overflow-x-auto rounded-[10px] border text-[15px] sm:table;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+.prose-bit th {
+  @apply label text-muted border-line border-b px-4 py-3 text-left text-[11px];
+}
+.prose-bit td {
+  @apply border-line-soft border-b px-4 py-2.5 align-top;
+}
+.prose-bit tr:last-child td {
+  @apply border-b-0;
+}
+.prose-bit img {
+  @apply border-line rounded-[10px] border;
+}
+.prose-bit a {
+  @apply text-accent-ink underline;
+}
+
+/* Flashcard flip */
+.flip {
+  perspective: 1200px;
+}
+.flip-inner {
+  transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transform-style: preserve-3d;
+}
+.flip-inner[data-flipped="true"] {
+  transform: rotateY(180deg);
+}
+.flip-face {
+  backface-visibility: hidden;
+}
+.flip-back {
+  transform: rotateY(180deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .flip-inner {
+    transition: none;
+  }
+}
