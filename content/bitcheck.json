@@ -1,0 +1,18 @@
+[
+  { "level": "A1", "question": "My name ___ Ana.", "options": ["am", "is", "are"], "answer": 1 },
+  { "level": "A1", "question": "They ___ from Brazil.", "options": ["is", "am", "are"], "answer": 2 },
+  { "level": "A1", "question": "___ you hungry?", "options": ["Is", "Are", "Do"], "answer": 1 },
+  { "level": "A1", "question": "Qual é a tradução de *Good night*?", "options": ["Boa tarde (chegando)", "Boa noite (despedida)", "Bom dia"], "answer": 1 },
+  { "level": "A2", "question": "She ___ to work every day.", "options": ["go", "goes", "going"], "answer": 1 },
+  { "level": "A2", "question": "I ___ TV last night.", "options": ["watch", "watched", "watching"], "answer": 1 },
+  { "level": "A2", "question": "There ___ two bugs in this file.", "options": ["is", "are", "be"], "answer": 1 },
+  { "level": "A2", "question": "We ___ a meeting tomorrow at 10.", "options": ["have", "has", "had"], "answer": 0 },
+  { "level": "B1", "question": "I ___ here since 2020.", "options": ["work", "have worked", "am work"], "answer": 1 },
+  { "level": "B1", "question": "If it rains, we ___ the event.", "options": ["will cancel", "would cancel", "cancelled"], "answer": 0 },
+  { "level": "B1", "question": "The report ___ by the team yesterday.", "options": ["wrote", "was written", "has write"], "answer": 1 },
+  { "level": "B1", "question": "*Could you elaborate on that?* significa:", "options": ["Você pode detalhar isso?", "Você pode apagar isso?", "Você pode testar isso?"], "answer": 0 },
+  { "level": "B2", "question": "If I ___ about the outage, I would have called you.", "options": ["knew", "had known", "would know"], "answer": 1 },
+  { "level": "B2", "question": "By the time we arrived, the meeting ___.", "options": ["already started", "had already started", "has already started"], "answer": 1 },
+  { "level": "B2", "question": "She suggested ___ the release.", "options": ["to postpone", "postponing", "postpone"], "answer": 1 },
+  { "level": "B2", "question": "*It's not a deal-breaker* significa que algo:", "options": ["impede o acordo", "não é impeditivo", "quebra o sistema"], "answer": 1 }
+]

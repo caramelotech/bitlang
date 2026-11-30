@@ -1,0 +1,19 @@
+[
+  { "slug": "grammar", "title": "Grammar", "description": "Gramática e estruturas" },
+  { "slug": "vocabulary", "title": "Vocabulary", "description": "Vocabulário contextualizado" },
+  { "slug": "pronunciation", "title": "Pronunciation", "description": "Pronúncia e fonética" },
+  { "slug": "listening", "title": "Listening", "description": "Compreensão auditiva" },
+  { "slug": "reading", "title": "Reading", "description": "Compreensão textual" },
+  { "slug": "speaking", "title": "Speaking", "description": "Comunicação oral" },
+  { "slug": "writing", "title": "Writing", "description": "Produção textual" },
+  { "slug": "expressions", "title": "Expressions", "description": "Expressões e idiomatismos" },
+  { "slug": "culture", "title": "Culture", "description": "Aspectos culturais" },
+  { "slug": "business-english", "title": "Business English", "description": "Inglês profissional" },
+  { "slug": "travel-english", "title": "Travel English", "description": "Inglês para viagens" },
+  {
+    "slug": "tech-english",
+    "title": "Tech English",
+    "description": "Documentações, entrevistas técnicas, code reviews, reuniões e times internacionais",
+    "featured": true
+  }
+]
