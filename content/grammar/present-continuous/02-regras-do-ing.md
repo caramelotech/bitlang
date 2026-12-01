@@ -25,25 +25,25 @@ quiz:
     answer: 1
 ---
 
-Na maioria dos verbos é só somar **-ing**: *work → working*, *read → reading*. As exceções seguem quatro padrões:
+Na maioria dos verbos é só somar **-ing**: _work → working_, _read → reading_. As exceções seguem quatro padrões:
 
-| Regra | Exemplos |
-| --- | --- |
-| **-e final cai** | make → making, write → writing, come → coming |
+| Regra                                              | Exemplos                                                       |
+| -------------------------------------------------- | -------------------------------------------------------------- |
+| **-e final cai**                                   | make → making, write → writing, come → coming                  |
 | **consoante + vogal + consoante → dobra a última** | run → running, sit → sitting, plan → planning, stop → stopping |
-| **-ie vira -y** | lie → lying, die → dying, tie → tying |
-| **-y continua** | study → studying, play → playing, enjoy → enjoying |
+| **-ie vira -y**                                    | lie → lying, die → dying, tie → tying                          |
+| **-y continua**                                    | study → studying, play → playing, enjoy → enjoying             |
 
 ## Detalhes da regra de dobrar
 
-- Só dobra quando a **última sílaba é a tônica**: *beGIN → beginning*, mas *VISit → visiting*, *LISten → listening*.
-- **w, x e y nunca dobram**: *fix → fixing*, *show → showing*.
-- Inglês britânico e americano às vezes divergem: *travelling* (UK) e *traveling* (US). Os dois estão certos.
+- Só dobra quando a **última sílaba é a tônica**: _beGIN → beginning_, mas _VISit → visiting_, _LISten → listening_.
+- **w, x e y nunca dobram**: _fix → fixing_, _show → showing_.
+- Inglês britânico e americano às vezes divergem: _travelling_ (UK) e _traveling_ (US). Os dois estão certos.
 
 ## Exceções do -e
 
-- *-ee* não perde nada: *see → seeing*, *agree → agreeing*.
-- *be → being*.
+- _-ee_ não perde nada: _see → seeing_, _agree → agreeing_.
+- _be → being_.
 
 ## Dica
 

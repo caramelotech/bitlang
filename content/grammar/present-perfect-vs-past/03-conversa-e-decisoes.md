@@ -11,16 +11,21 @@ flashcards:
     back: "We haven't made a decision yet."
 quiz:
   - question: "Have you ever worked abroad? Yes. I ___ in Dublin in 2021."
-    options: ["have worked","worked","have been working"]
+    options: ["have worked", "worked", "have been working"]
     answer: 1
     explanation: "In 2021 identifica o período encerrado."
   - question: "A decisão ainda está pendente. Qual frase usar?"
-    options: ["We didn't decide last Friday.","We made a decision today.","We haven't decided yet."]
+    options:
+      [
+        "We didn't decide last Friday.",
+        "We made a decision today.",
+        "We haven't decided yet.",
+      ]
     answer: 2
     explanation: "Yet indica que a decisão segue pendente."
 ---
 
-Em uma conversa, comece com *Have you ever...?* ou um balanço até agora. Quando surgir um episódio concreto, use *when/why + did* para pedir detalhes.
+Em uma conversa, comece com _Have you ever...?_ ou um balanço até agora. Quando surgir um episódio concreto, use _when/why + did_ para pedir detalhes.
 
 ## Em contexto
 
@@ -34,18 +39,18 @@ Em uma conversa, comece com *Have you ever...?* ou um balanço até agora. Quand
 
 ## Erros comuns
 
-| Evite neste contexto | Use |
-| --- | --- |
-| When have you turned it down? (Pergunta sobre esse episódio.) | When did you turn it down? |
-| We did a decision after the meeting. | We made a decision after the meeting. |
+| Evite neste contexto                                          | Use                                   |
+| ------------------------------------------------------------- | ------------------------------------- |
+| When have you turned it down? (Pergunta sobre esse episódio.) | When did you turn it down?            |
+| We did a decision after the meeting.                          | We made a decision after the meeting. |
 
 ## Dúvida frequente
 
-**O que muda entre I haven't decided e I didn't decide?** A primeira frase apresenta a decisão como pendente agora. A segunda precisa de um contexto passado, como *I didn't decide during the meeting*.
+**O que muda entre I haven't decided e I didn't decide?** A primeira frase apresenta a decisão como pendente agora. A segunda precisa de um contexto passado, como _I didn't decide during the meeting_.
 
 ## Na fala cotidiana
 
-*A tough call* é uma decisão difícil. *Trust your gut* significa confiar na intuição. *Test the waters* é experimentar algo em pequena escala antes de assumir um compromisso.
+_A tough call_ é uma decisão difícil. _Trust your gut_ significa confiar na intuição. _Test the waters_ é experimentar algo em pequena escala antes de assumir um compromisso.
 
 ## Para saber mais
 

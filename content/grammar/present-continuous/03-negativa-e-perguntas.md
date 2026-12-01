@@ -15,30 +15,36 @@ flashcards:
     back: "Forma falada de *What are you doing?*"
 quiz:
   - question: "Qual pergunta está correta?"
-    options: ["Do you working now?", "Are you working now?", "You are working now?"]
+    options:
+      ["Do you working now?", "Are you working now?", "You are working now?"]
     answer: 1
     explanation: "No present continuous o auxiliar é o to be. Nada de do/does."
   - question: "He ___ listening. He has headphones on."
     options: ["doesn't", "isn't", "don't"]
     answer: 1
-  - question: "\"Alguém está te ajudando nesse projeto?\""
-    options: ["Somebody is helping you with this project?", "Is anybody helping you with this project?", "Does anybody helping you with this project?"]
+  - question: '"Alguém está te ajudando nesse projeto?"'
+    options:
+      [
+        "Somebody is helping you with this project?",
+        "Is anybody helping you with this project?",
+        "Does anybody helping you with this project?",
+      ]
     answer: 1
     explanation: "Inverta o to be e, na pergunta, prefira *anybody*."
 ---
 
 O verb to be já é o auxiliar do present continuous. Então a negativa e a pergunta funcionam **exatamente como no to be**.
 
-| Forma | Estrutura | Exemplo |
-| --- | --- | --- |
-| Negativa | sujeito + to be + **not** + -ing | *She **isn't** coming today.* |
-| Pergunta | **to be** + sujeito + -ing | _**Are** you recording?_ |
-| Pergunta negativa | **to be + n't** + sujeito + -ing | _**Aren't** they studying?_ |
+| Forma             | Estrutura                        | Exemplo                       |
+| ----------------- | -------------------------------- | ----------------------------- |
+| Negativa          | sujeito + to be + **not** + -ing | _She **isn't** coming today._ |
+| Pergunta          | **to be** + sujeito + -ing       | _**Are** you recording?_      |
+| Pergunta negativa | **to be + n't** + sujeito + -ing | _**Aren't** they studying?_   |
 
 ## Respostas curtas
 
-- *Are you using this chair?* - *Yes, I **am**.* / *No, I'**m not**.*
-- *Is it raining?* - *Yes, it **is**.* / *No, it **isn't**.*
+- _Are you using this chair?_ - _Yes, I **am**._ / _No, I'**m not**._
+- _Is it raining?_ - _Yes, it **is**._ / _No, it **isn't**._
 
 ## Com palavra interrogativa
 
@@ -50,9 +56,9 @@ O verb to be já é o auxiliar do present continuous. Então a negativa e a perg
 
 Do e does são do simple present. Com -ing, o auxiliar é sempre o to be:
 
-- *~~Do you watching~~* → _**Are** you watching?_
-- *~~Does she working~~* → _**Is** she working?_
+- _~~Do you watching~~_ → _**Are** you watching?_
+- _~~Does she working~~_ → _**Is** she working?_
 
 ## Na fala rápida
 
-_**Whatcha doin'?**_ é como soa *What are you doing?* numa conversa informal entre amigos. Vale reconhecer, mas escreva a forma completa.
+_**Whatcha doin'?**_ é como soa _What are you doing?_ numa conversa informal entre amigos. Vale reconhecer, mas escreva a forma completa.

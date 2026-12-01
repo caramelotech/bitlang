@@ -11,11 +11,16 @@ flashcards:
     back: "That's good news, isn't it?"
 quiz:
   - question: "Você não sabe se a biblioteca abre aos sábados. Como a tag pode soar?"
-    options: ["Com voz subindo no fim.","Com voz sempre descendo no fim.","Sem mudança ligada à intenção."]
+    options:
+      [
+        "Com voz subindo no fim.",
+        "Com voz sempre descendo no fim.",
+        "Sem mudança ligada à intenção.",
+      ]
     answer: 0
     explanation: "A subida tende a pedir confirmação genuína."
   - question: "That was a great talk, wasn't it? com queda costuma buscar..."
-    options: ["Uma tradução.","Uma data.","Concordância."]
+    options: ["Uma tradução.", "Uma data.", "Concordância."]
     answer: 2
     explanation: "A queda costuma convidar o ouvinte a concordar."
 ---
@@ -26,13 +31,13 @@ Com voz subindo no fim, a tag tende a pedir informação que você não sabe. Co
 
 ## Em contexto
 
-*The bus leaves at six, doesn't it?* ↗ Você está conferindo um horário que não lembra. *That was a long meeting, wasn't it?* ↘ Você espera que o colega concorde.
+_The bus leaves at six, doesn't it?_ ↗ Você está conferindo um horário que não lembra. _That was a long meeting, wasn't it?_ ↘ Você espera que o colega concorde.
 
 ## Erros comuns
 
-| Evite neste contexto | Use |
-| --- | --- |
-| The weather is improving, does it? | The weather is improving, isn't it? |
+| Evite neste contexto                  | Use                                    |
+| ------------------------------------- | -------------------------------------- |
+| The weather is improving, does it?    | The weather is improving, isn't it?    |
 | You haven't seen the update, did you? | You haven't seen the update, have you? |
 
 ## Dúvida frequente
@@ -41,7 +46,7 @@ Com voz subindo no fim, a tag tende a pedir informação que você não sabe. Co
 
 ## Na fala cotidiana
 
-*Lucky you!* é uma reação informal a uma boa notícia. Pelo tom, pode expressar alegria genuína ou ironia.
+_Lucky you!_ é uma reação informal a uma boa notícia. Pelo tom, pode expressar alegria genuína ou ironia.
 
 ## Para saber mais
 
