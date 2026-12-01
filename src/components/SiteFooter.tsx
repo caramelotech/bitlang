@@ -9,7 +9,7 @@ export function SiteFooter() {
           <span className="font-display text-bg text-[22px] font-bold">BitLang</span>
           <span>{SITE.tagline}</span>
         </div>
-        <div className="flex flex-wrap gap-6 text-[15px] [&_a]:text-bg [&_a:hover]:text-accent-on-dark">
+        <div className="flex flex-wrap gap-x-6 text-[15px] [&_a]:inline-flex [&_a]:min-h-11 [&_a]:items-center [&_a]:text-bg [&_a:hover]:text-accent-on-dark">
           <Link href="/library/">BitLibrary</Link>
           <a href={SITE.repo} target="_blank" rel="noreferrer">
             BitHub

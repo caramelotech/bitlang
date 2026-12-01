@@ -143,7 +143,7 @@ export default function Home() {
             Um conjunto de tópicos forma um módulo, uma das áreas da BitLibrary.
           </LevelCard>
           <div className="card bg-ink text-bg border-ink flex flex-[1_1_220px] flex-col gap-3.5">
-            <svg width="120" height="22" viewBox="0 0 120 22" fill="none" stroke="#E39A4F" strokeWidth="2" aria-hidden="true">
+            <svg width="120" height="22" viewBox="0 0 120 22" fill="none" stroke="currentColor" strokeWidth="2" className="text-accent-on-dark" aria-hidden="true">
               <rect x="1" y="1" width="20" height="20" rx="4" />
               <path d="M21 11h28" />
               <rect x="49" y="1" width="20" height="20" rx="4" />
@@ -168,7 +168,7 @@ export default function Home() {
               <span className="label text-accent-ink">BitLibrary · Áreas de conhecimento</span>
               <h2 className="h2">{areas.length} áreas para começar em inglês.</h2>
             </div>
-            <Link href="/library/" className="font-semibold underline">
+            <Link href="/library/" className="inline-flex min-h-11 items-center font-semibold underline">
               Ver toda a BitLibrary
             </Link>
           </div>

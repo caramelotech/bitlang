@@ -1,7 +1,6 @@
 import Link from "next/link";
-import { SITE } from "@/lib/site";
 import { Logo } from "./Logo";
-import { RecallBadge } from "./progress/RecallBadge";
+import { NavLinks } from "./NavLinks";
 
 export function SiteHeader() {
   return (
@@ -11,16 +10,7 @@ export function SiteHeader() {
         aria-label="Principal"
       >
         <Logo />
-        <div className="order-3 flex w-full flex-wrap gap-x-7 gap-y-2 text-[15px] font-medium md:order-none md:w-auto">
-          <Link href="/library/">BitLibrary</Link>
-          <Link href="/recall/" className="inline-flex items-center gap-1.5">
-            BitRecall <RecallBadge />
-          </Link>
-          <Link href="/#anatomia">Como funciona</Link>
-          <a href={SITE.repo} target="_blank" rel="noreferrer">
-            BitHub
-          </a>
-        </div>
+        <NavLinks />
         <Link href="/bitcheck/" className="btn-dark">
           Fazer o BitCheck
         </Link>

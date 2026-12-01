@@ -48,6 +48,25 @@ As três fontes vêm do Google Fonts; no Next.js são carregadas com `next/font/
 - **Botões**: primário escuro (`ink` com texto branco), primário acento (`accent` com texto `ink`), secundário com borda `ink`. Raio 10-12px, altura mínima 44px.
 - **Logo**: grade 2x2 de quadradinhos alternando `accent` e `ink` + "BitLang" em Space Grotesk 700.
 
+## Movimento
+
+Tokens em `src/app/globals.css` (`:root`); componentes usam só estes valores. Revisado com a skill `design:ux-motion-principles`.
+
+| Token | Valor | Uso |
+| --- | --- | --- |
+| `--ease-out` | `cubic-bezier(0.2, 0, 0, 1)` | Entradas e respostas (também é o `ease-out` do Tailwind) |
+| `--ease-in` | `cubic-bezier(0.3, 0, 1, 1)` | Saídas |
+| `--ease-in-out` | `cubic-bezier(0.65, 0, 0.35, 1)` | Movimento dentro da tela |
+| `--duration-fast` | 150ms | Hover, press, troca de cor |
+| `--duration-base` | 200ms | Algo que aparece (`appear`) |
+| `--duration-slow` | 300ms | Virar o FlashBit |
+
+- Botões (`btn-*`) e opções de quiz e BitCheck (`pressable`) respondem ao clique com escala (0.97 e 0.98) em 150ms.
+- Todo link e botão tem foco visível (contorno `ink` de 2px).
+- O FlashBit vira em 300ms com o mouse ou toque; pelo teclado (Enter/Espaço) vira na hora.
+- Com `prefers-reduced-motion`, somem a entrada `appear`, a virada do FlashBit e a escala do clique; trocas de cor continuam.
+- Só `transform`/`scale`, `opacity` e cores são animados.
+
 ## Seções da Home (ordem do design)
 
 1. **Nav**: logo, links (BitPath, BitLibrary, Ferramentas, Anatomia de um Bit, BitHub), "Entrar" e "Fazer o BitCheck".
@@ -60,6 +79,9 @@ As três fontes vêm do Google Fonts; no Next.js são carregadas com `next/font/
 8. **Footer** escuro.
 
 ## Adaptações feitas na implementação
+
+- Links do header e do footer têm 44px de altura de toque; os da trilha (breadcrumbs), 24px. O header marca a seção atual (`aria-current`, cor `accent-ink`).
+- Imagens dos Bits usam contorno interno translúcido (`rgb(0 0 0 / .1)`) em vez de borda cinza sólida.
 
 - "Entrar" foi removido: o MVP não tem login.
 - O card de progresso do hero mostra o progresso real do navegador; sem progresso, mostra o primeiro tópico de Grammar como convite.

@@ -8,7 +8,13 @@ export function Breadcrumbs({ items }: { items: Crumb[] }) {
       {items.map((c, i) => (
         <span key={i} className="flex gap-2">
           {i > 0 && <span aria-hidden="true">›</span>}
-          {c.href ? <Link href={c.href}>{c.label}</Link> : <span aria-current="page">{c.label}</span>}
+          {c.href ? (
+            <Link href={c.href} className="-my-1 inline-flex min-h-6 items-center">
+              {c.label}
+            </Link>
+          ) : (
+            <span aria-current="page">{c.label}</span>
+          )}
         </span>
       ))}
     </nav>
