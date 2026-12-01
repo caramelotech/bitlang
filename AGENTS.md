@@ -135,7 +135,7 @@ Short explanation in pt-BR, tables and examples.
 - `title` and `objective` are required; the build fails without them.
 - Flashcard and quiz strings support only `*italic*` and `**bold**`.
 - Images go in `public/visualbits/<area>/`, always with alt text, only own or freely licensed images.
-- An area with no topic folder appears as "Em breve". Pronunciation, Listening and Speaking depend on the audio research in [docs/audio.md](docs/audio.md).
+- An area with no topic folder appears as "Em breve". Listening and Speaking depend on the audio research in [docs/audio.md](docs/audio.md). Pronunciation Bits are text-only (IPA in `/.../`, stressed syllables in bold) until audio exists.
 
 ## Deploy
 

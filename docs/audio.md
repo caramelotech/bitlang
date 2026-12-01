@@ -20,4 +20,4 @@ Pesquisa sobre como oferecer prática de áudio sem custo e sem backend.
 3. **Speaking/Pronunciation:** exercício "repita a frase" com `SpeechRecognition` como recurso experimental, só onde houver suporte, com aviso de que o áudio é processado pelo navegador/serviço do fabricante. Avaliação fonética real (pontuação por fonema) fica como proposta futura, pois depende de serviço pago ou modelo pesado.
 4. **Conteúdo de pronúncia sem áudio já é viável:** IPA, pares mínimos (ship/sheep), sílaba tônica e padrões de -ed/-s podem ser Bits normais com tabelas.
 
-Por isso Pronunciation, Listening e Speaking aparecem na BitLibrary como "em breve" no MVP.
+Por isso Listening e Speaking aparecem na BitLibrary como "em breve" no MVP. Pronunciation já tem conteúdo sem áudio (item 4): tônica, TH, schwa, -ed, fala encadeada e reduções, com transcrição fonética. Quando o botão "ouvir" existir, esses Bits são os primeiros candidatos a recebê-lo.

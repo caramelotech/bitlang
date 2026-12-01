@@ -71,12 +71,12 @@ O design mostra 12 áreas. Speaking aparece no design mas não na lista original
 | Vocabulary | Vocabulário contextualizado | MVP com conteúdo |
 | Tech English | Documentações, entrevistas técnicas, code reviews, reuniões e times internacionais | MVP com conteúdo (destaque) |
 | Reading | Compreensão textual | Estrutura pronta |
-| Writing | Produção textual | Estrutura pronta |
-| Expressions | Expressões e idiomatismos | Estrutura pronta |
+| Writing | Produção textual | MVP com conteúdo |
+| Expressions | Expressões e idiomatismos | MVP com conteúdo |
 | Culture | Aspectos culturais | Estrutura pronta |
 | Business English | Inglês profissional | Estrutura pronta |
-| Travel English | Inglês para viagens | Estrutura pronta |
-| Pronunciation | Pronúncia e fonética | Depende de [audio.md](audio.md) |
+| Travel English | Inglês para viagens | MVP com conteúdo |
+| Pronunciation | Pronúncia e fonética | Conteúdo sem áudio (IPA, tônica, padrões); prática com áudio depende de [audio.md](audio.md) |
 | Listening | Compreensão auditiva | Depende de [audio.md](audio.md) |
 | Speaking | Comunicação oral | Depende de [audio.md](audio.md) |
 
