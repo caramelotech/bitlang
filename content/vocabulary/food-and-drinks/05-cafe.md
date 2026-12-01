@@ -22,29 +22,34 @@ quiz:
     options: ["Espresso", "Cappuccino", "Latte"]
     answer: 2
     explanation: "O latte é quase todo leite vaporizado. O cappuccino tem menos leite e mais espuma."
-  - question: "\"Um café pequeno, por favor\" numa cafeteria:"
-    options: ["A little coffee, please.", "A small coffee, please.", "A few coffee, please."]
+  - question: '"Um café pequeno, por favor" numa cafeteria:'
+    options:
+      [
+        "A little coffee, please.",
+        "A small coffee, please.",
+        "A few coffee, please.",
+      ]
     answer: 1
     explanation: "Tamanho de bebida é *small*, *medium* ou *large*."
 ---
 
-| | Em inglês | O que é |
-| --- | --- | --- |
-| ![Xícara pequena de espresso com crema](/visualbits/vocabulary/food/espresso.svg) | **espresso** | Café curto e forte, na xícara pequena |
-| ![Caneca de café preto, sem leite](/visualbits/vocabulary/food/black-coffee.svg) | **black coffee** | Café puro, sem leite |
-| ![Caneca de café com leite](/visualbits/vocabulary/food/coffee-with-milk.svg) | **coffee with milk** | Café com leite |
-| ![Cappuccino com espuma alta e chocolate em pó](/visualbits/vocabulary/food/cappuccino.svg) | **cappuccino** | Espresso, leite e muita espuma |
-| ![Latte no copo de vidro, com bastante leite e espuma](/visualbits/vocabulary/food/latte.svg) | **latte** | Espresso com bastante leite vaporizado |
+|                                                                                               | Em inglês            | O que é                                |
+| --------------------------------------------------------------------------------------------- | -------------------- | -------------------------------------- |
+| ![Xícara pequena de espresso com crema](/visualbits/vocabulary/food/espresso.svg)             | **espresso**         | Café curto e forte, na xícara pequena  |
+| ![Caneca de café preto, sem leite](/visualbits/vocabulary/food/black-coffee.svg)              | **black coffee**     | Café puro, sem leite                   |
+| ![Caneca de café com leite](/visualbits/vocabulary/food/coffee-with-milk.svg)                 | **coffee with milk** | Café com leite                         |
+| ![Cappuccino com espuma alta e chocolate em pó](/visualbits/vocabulary/food/cappuccino.svg)   | **cappuccino**       | Espresso, leite e muita espuma         |
+| ![Latte no copo de vidro, com bastante leite e espuma](/visualbits/vocabulary/food/latte.svg) | **latte**            | Espresso com bastante leite vaporizado |
 
 ## Pedindo
 
-- *Can I get a **medium latte**, please?* - Pode ser um latte médio?
-- *A **black coffee**, no sugar.* - Um café puro, sem açúcar.
-- *Do you have **decaf**?* - Vocês têm descafeinado?
-- *For here or **to go**?* - Para tomar aqui ou para viagem?
+- _Can I get a **medium latte**, please?_ - Pode ser um latte médio?
+- _A **black coffee**, no sugar._ - Um café puro, sem açúcar.
+- _Do you have **decaf**?_ - Vocês têm descafeinado?
+- _For here or **to go**?_ - Para tomar aqui ou para viagem?
 
 ## Atenção
 
 - Pronuncia-se **es-PRESS-o**. "Expresso", com x, é um erro comum até entre nativos.
 - **Americano** é espresso com água quente: fica parecido com o nosso café coado.
-- No Reino Unido, *white coffee* é café com leite.
+- No Reino Unido, _white coffee_ é café com leite.

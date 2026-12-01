@@ -25,15 +25,15 @@ quiz:
 
 Em português, uma pergunta muitas vezes só muda a entonação. Em inglês, com o to be, **o verbo vai para antes do sujeito**.
 
-| Afirmativa | Pergunta |
-| --- | --- |
+| Afirmativa         | Pergunta           |
+| ------------------ | ------------------ |
 | You **are** ready. | **Are** you ready? |
-| He **is** online. | **Is** he online? |
-| I **am** late. | **Am** I late? |
+| He **is** online.  | **Is** he online?  |
+| I **am** late.     | **Am** I late?     |
 
 ## Com palavras interrogativas
 
-A palavra de pergunta (*what, where, who, how*) vem primeiro, depois o verbo, depois o sujeito:
+A palavra de pergunta (_what, where, who, how_) vem primeiro, depois o verbo, depois o sujeito:
 
 - **Where** is the meeting?
 - **What** is your name?

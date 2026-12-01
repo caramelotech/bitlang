@@ -27,22 +27,22 @@ quiz:
     answer: 0
 ---
 
-Em lanchonetes americanas, pedir só *fried egg* não basta: a pessoa vai perguntar **como** você quer. O segredo é a palavra **over** (virado) e o quanto a gema cozinha depois.
+Em lanchonetes americanas, pedir só _fried egg_ não basta: a pessoa vai perguntar **como** você quer. O segredo é a palavra **over** (virado) e o quanto a gema cozinha depois.
 
-| | Em inglês | Como fica |
-| --- | --- | --- |
-| ![Ovo frito com a gema para cima, sem virar](/visualbits/vocabulary/food/egg-sunny-side-up.svg) | **sunny side up** | Não é virado. Gema para cima e mole. |
-| ![Ovo frito virado, com a gema mole escorrendo](/visualbits/vocabulary/food/egg-over-easy.svg) | **over easy** | Virado rapidinho. Gema mole, escorre. |
-| ![Ovo frito virado, com a gema cremosa](/visualbits/vocabulary/food/egg-over-medium.svg) | **over medium** | Virado um pouco mais. Gema cremosa. |
-| ![Ovo frito virado, com a gema dura](/visualbits/vocabulary/food/egg-over-hard.svg) | **over hard** | Virado até a gema ficar dura. |
+|                                                                                                 | Em inglês         | Como fica                             |
+| ----------------------------------------------------------------------------------------------- | ----------------- | ------------------------------------- |
+| ![Ovo frito com a gema para cima, sem virar](/visualbits/vocabulary/food/egg-sunny-side-up.svg) | **sunny side up** | Não é virado. Gema para cima e mole.  |
+| ![Ovo frito virado, com a gema mole escorrendo](/visualbits/vocabulary/food/egg-over-easy.svg)  | **over easy**     | Virado rapidinho. Gema mole, escorre. |
+| ![Ovo frito virado, com a gema cremosa](/visualbits/vocabulary/food/egg-over-medium.svg)        | **over medium**   | Virado um pouco mais. Gema cremosa.   |
+| ![Ovo frito virado, com a gema dura](/visualbits/vocabulary/food/egg-over-hard.svg)             | **over hard**     | Virado até a gema ficar dura.         |
 
 ## Pedindo
 
-- *How would you like your eggs?* - Como você quer seus ovos?
-- *Two eggs **over easy**, please.* - Dois ovos virados com gema mole, por favor.
-- *Can I get them **over hard**?* - Pode fazer com a gema dura?
+- _How would you like your eggs?_ - Como você quer seus ovos?
+- _Two eggs **over easy**, please._ - Dois ovos virados com gema mole, por favor.
+- _Can I get them **over hard**?_ - Pode fazer com a gema dura?
 
 ## Atenção
 
 - **Yolk** (/joʊk/, o "l" é mudo) é a gema; **egg white** é a clara.
-- *Runny yolk* é gema mole, que escorre. *Hard yolk* é gema dura.
+- _Runny yolk_ é gema mole, que escorre. _Hard yolk_ é gema dura.

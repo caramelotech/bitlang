@@ -19,7 +19,12 @@ quiz:
     answer: 1
     explanation: "Bebida servida com gelo é *iced*. *Cold tea* soa como um chá quente que esfriou."
   - question: "*Cold brew* é:"
-    options: ["Café quente com gelo", "Café extraído em água fria por muitas horas", "Café batido com gelo"]
+    options:
+      [
+        "Café quente com gelo",
+        "Café extraído em água fria por muitas horas",
+        "Café batido com gelo",
+      ]
     answer: 1
     explanation: "*Brew* é preparar a bebida. No *cold brew* o café nunca é aquecido."
   - question: "Uma água que não está nem gelada nem quente está em:"
@@ -32,30 +37,30 @@ quiz:
 
 Do mais quente para o mais frio:
 
-| | Em inglês | Em português |
-| --- | --- | --- |
-| ![Xícara de chá quente soltando bastante vapor](/visualbits/vocabulary/food/hot.svg) | **hot** | Quente |
-| ![Xícara de chá morno, com um vapor bem fraco](/visualbits/vocabulary/food/lukewarm.svg) | **lukewarm** / **warm** | Morno |
-| ![Copo de água em temperatura ambiente, sem gelo](/visualbits/vocabulary/food/room-temperature.svg) | **room temperature** | Natural, temperatura ambiente |
-| ![Copo de suco gelado da geladeira, sem gelo, com gotas de condensação](/visualbits/vocabulary/food/cold-chilled.svg) | **cold** / **chilled** | Gelado da geladeira, sem gelo |
-| ![Copo de chá gelado com cubos de gelo, limão e canudo](/visualbits/vocabulary/food/iced-tea.svg) | **iced tea** | Chá gelado, com gelo |
-| ![Copo de café gelado com gelo, leite e canudo](/visualbits/vocabulary/food/iced-coffee.svg) | **iced coffee** | Café gelado, com gelo |
-| ![Garrafa de cold brew: café extraído em água fria por muitas horas](/visualbits/vocabulary/food/cold-brew.svg) | **cold brew** | Café extraído a frio, por 12 a 24 horas |
-| ![Bebida batida com gelo (frappé), com chantilly e canudo](/visualbits/vocabulary/food/frozen.svg) | **frozen** / **blended** | Batido com gelo, tipo frappé |
+|                                                                                                                       | Em inglês                | Em português                            |
+| --------------------------------------------------------------------------------------------------------------------- | ------------------------ | --------------------------------------- |
+| ![Xícara de chá quente soltando bastante vapor](/visualbits/vocabulary/food/hot.svg)                                  | **hot**                  | Quente                                  |
+| ![Xícara de chá morno, com um vapor bem fraco](/visualbits/vocabulary/food/lukewarm.svg)                              | **lukewarm** / **warm**  | Morno                                   |
+| ![Copo de água em temperatura ambiente, sem gelo](/visualbits/vocabulary/food/room-temperature.svg)                   | **room temperature**     | Natural, temperatura ambiente           |
+| ![Copo de suco gelado da geladeira, sem gelo, com gotas de condensação](/visualbits/vocabulary/food/cold-chilled.svg) | **cold** / **chilled**   | Gelado da geladeira, sem gelo           |
+| ![Copo de chá gelado com cubos de gelo, limão e canudo](/visualbits/vocabulary/food/iced-tea.svg)                     | **iced tea**             | Chá gelado, com gelo                    |
+| ![Copo de café gelado com gelo, leite e canudo](/visualbits/vocabulary/food/iced-coffee.svg)                          | **iced coffee**          | Café gelado, com gelo                   |
+| ![Garrafa de cold brew: café extraído em água fria por muitas horas](/visualbits/vocabulary/food/cold-brew.svg)       | **cold brew**            | Café extraído a frio, por 12 a 24 horas |
+| ![Bebida batida com gelo (frappé), com chantilly e canudo](/visualbits/vocabulary/food/frozen.svg)                    | **frozen** / **blended** | Batido com gelo, tipo frappé            |
 
 ## Iced, cold ou frozen?
 
 Em português dizemos "gelado" para tudo. Em inglês:
 
-- **iced**: servido **com gelo**. *Iced tea*, *iced latte*.
-- **cold** / **chilled**: frio, da geladeira. *A cold beer*, *chilled water*.
-- **frozen**: congelado ou batido com gelo. *Frozen margarita*.
+- **iced**: servido **com gelo**. _Iced tea_, _iced latte_.
+- **cold** / **chilled**: frio, da geladeira. _A cold beer_, _chilled water_.
+- **frozen**: congelado ou batido com gelo. _Frozen margarita_.
 
-*Iced coffee* é café quente que esfria no gelo. *Cold brew* nunca foi quente: fica mais suave e menos ácido.
+_Iced coffee_ é café quente que esfria no gelo. _Cold brew_ nunca foi quente: fica mais suave e menos ácido.
 
 ## Pedindo
 
-- *Can I get an **iced latte**?* - Pode ser um latte gelado?
-- ***No ice**, please.* / ***Light ice**, please.* - Sem gelo. / Pouco gelo.
-- *Is the water **cold** or **room temperature**?* - A água é gelada ou natural?
-- *Sweetened or **unsweetened**?* - Adoçado ou sem açúcar?
+- _Can I get an **iced latte**?_ - Pode ser um latte gelado?
+- **\*No ice**, please.\* / **\*Light ice**, please.\* - Sem gelo. / Pouco gelo.
+- _Is the water **cold** or **room temperature**?_ - A água é gelada ou natural?
+- _Sweetened or **unsweetened**?_ - Adoçado ou sem açúcar?

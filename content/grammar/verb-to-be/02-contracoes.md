@@ -23,21 +23,21 @@ quiz:
 
 Na conversa e em textos informais, o to be quase sempre aparece **contraído**. O apóstrofo (') substitui a letra que sumiu.
 
-| Forma completa | Contração |
-| --- | --- |
-| I am | I'm |
-| You are | You're |
+| Forma completa         | Contração           |
+| ---------------------- | ------------------- |
+| I am                   | I'm                 |
+| You are                | You're              |
 | He is / She is / It is | He's / She's / It's |
-| We are | We're |
-| They are | They're |
+| We are                 | We're               |
+| They are               | They're             |
 
 ## Quando usar
 
 - **Contração**: conversas, mensagens, e-mails informais, chats do time.
-- **Forma completa**: documentos formais, ou para dar ênfase (*I **am** sure!*).
+- **Forma completa**: documentos formais, ou para dar ênfase (_I **am** sure!_).
 
 ## Armadilhas comuns
 
-- *it's* (it is) x *its* (posse): *It's a bug in its parser.*
-- *we're* (we are) x *were* (passado) x *where* (onde).
-- *they're* x *their* x *there* soam iguais, mas têm sentidos diferentes.
+- _it's_ (it is) x _its_ (posse): _It's a bug in its parser._
+- _we're_ (we are) x _were_ (passado) x _where_ (onde).
+- _they're_ x _their_ x _there_ soam iguais, mas têm sentidos diferentes.

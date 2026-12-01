@@ -27,22 +27,22 @@ quiz:
 
 Para negar, basta colocar **not** depois do verbo to be.
 
-| Afirmativa | Negativa | Contraída |
-| --- | --- | --- |
-| I am | I am **not** | I'm not |
-| She is | She is **not** | She isn't / She's not |
-| They are | They are **not** | They aren't / They're not |
+| Afirmativa | Negativa         | Contraída                 |
+| ---------- | ---------------- | ------------------------- |
+| I am       | I am **not**     | I'm not                   |
+| She is     | She is **not**   | She isn't / She's not     |
+| They are   | They are **not** | They aren't / They're not |
 
 ## Duas formas de contrair
 
-Com *is* e *are* existem duas contrações possíveis, com o mesmo sentido:
+Com _is_ e _are_ existem duas contrações possíveis, com o mesmo sentido:
 
-- *He isn't here.* = *He's not here.*
-- *We aren't ready.* = *We're not ready.*
+- _He isn't here._ = _He's not here._
+- _We aren't ready._ = _We're not ready._
 
 Com **I** só existe uma: **I'm not**.
 
 ## No dia a dia
 
-- *The build isn't green yet.* - O build ainda não está verde.
-- *I'm not sure about this approach.* - Não tenho certeza sobre essa abordagem.
+- _The build isn't green yet._ - O build ainda não está verde.
+- _I'm not sure about this approach._ - Não tenho certeza sobre essa abordagem.

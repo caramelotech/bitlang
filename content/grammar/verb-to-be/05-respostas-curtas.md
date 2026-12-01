@@ -21,13 +21,13 @@ quiz:
 
 Em inglês é mais natural responder com **Yes/No + sujeito + to be** do que só "Yes" ou "No".
 
-| Pergunta | Sim | Não |
-| --- | --- | --- |
-| Are you ready? | Yes, I **am**. | No, I'm **not**. |
-| Is he online? | Yes, he **is**. | No, he **isn't**. |
+| Pergunta       | Sim                | Não                  |
+| -------------- | ------------------ | -------------------- |
+| Are you ready? | Yes, I **am**.     | No, I'm **not**.     |
+| Is he online?  | Yes, he **is**.    | No, he **isn't**.    |
 | Are they here? | Yes, they **are**. | No, they **aren't**. |
 
 ## Regra de ouro
 
-- Na resposta **afirmativa**, nada de contração: *Yes, I am.* (nunca *Yes, I'm.*)
-- Na **negativa**, a contração é o mais comum: *No, it isn't.*
+- Na resposta **afirmativa**, nada de contração: _Yes, I am._ (nunca _Yes, I'm._)
+- Na **negativa**, a contração é o mais comum: _No, it isn't._

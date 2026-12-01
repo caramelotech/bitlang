@@ -18,12 +18,12 @@ quiz:
     answer: 1
 ---
 
-| Intenção | Resposta |
-| --- | --- |
-| Aceitar | *Good catch, fixed in abc123.* / *Done, thanks!* |
-| Explicar | *I went with X because...* |
-| Discordar com respeito | *I see your point, but I think X is safer here because...* |
-| Adiar | *Good idea, I'll address this in a follow-up PR.* |
-| Pedir esclarecimento | *Could you elaborate on this?* |
+| Intenção               | Resposta                                                   |
+| ---------------------- | ---------------------------------------------------------- |
+| Aceitar                | _Good catch, fixed in abc123._ / _Done, thanks!_           |
+| Explicar               | _I went with X because..._                                 |
+| Discordar com respeito | _I see your point, but I think X is safer here because..._ |
+| Adiar                  | _Good idea, I'll address this in a follow-up PR._          |
+| Pedir esclarecimento   | _Could you elaborate on this?_                             |
 
-Dica: agradecer o review (*Thanks for the review!*) é comum e bem visto em times internacionais.
+Dica: agradecer o review (_Thanks for the review!_) é comum e bem visto em times internacionais.

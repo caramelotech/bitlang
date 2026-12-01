@@ -27,21 +27,21 @@ quiz:
 
 Em português, **ser** e **estar** são verbos diferentes. Em inglês, os dois são o mesmo verbo: **to be**. O contexto define o sentido.
 
-| Pronome | to be | Exemplo |
-| --- | --- | --- |
-| I | **am** | I am Brazilian. |
-| You | **are** | You are late. |
-| He / She / It | **is** | It is cold. |
-| We | **are** | We are ready. |
-| They | **are** | They are at work. |
+| Pronome       | to be   | Exemplo           |
+| ------------- | ------- | ----------------- |
+| I             | **am**  | I am Brazilian.   |
+| You           | **are** | You are late.     |
+| He / She / It | **is**  | It is cold.       |
+| We            | **are** | We are ready.     |
+| They          | **are** | They are at work. |
 
 ## Regra rápida
 
 - **am** só com **I**.
-- **is** com **he, she, it** (e com qualquer coisa no singular: *the code is*).
-- **are** com **you, we, they** (e com qualquer coisa no plural: *the tests are*).
+- **is** com **he, she, it** (e com qualquer coisa no singular: _the code is_).
+- **are** com **you, we, they** (e com qualquer coisa no plural: _the tests are_).
 
 ## Ser ou estar?
 
-- *I am a teacher.* - Eu **sou** professor.
-- *I am tired.* - Eu **estou** cansado.
+- _I am a teacher._ - Eu **sou** professor.
+- _I am tired._ - Eu **estou** cansado.

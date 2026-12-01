@@ -20,15 +20,15 @@ quiz:
     answer: 0
 ---
 
-| Situação | Cumprimento |
-| --- | --- |
-| Neutro, qualquer hora | Hi / Hello |
-| Manhã (até o meio-dia) | Good morning |
-| Tarde (até ~18h) | Good afternoon |
-| Noite (chegando) | Good evening |
+| Situação               | Cumprimento       |
+| ---------------------- | ----------------- |
+| Neutro, qualquer hora  | Hi / Hello        |
+| Manhã (até o meio-dia) | Good morning      |
+| Tarde (até ~18h)       | Good afternoon    |
+| Noite (chegando)       | Good evening      |
 | Informal, entre amigos | Hey! / What's up? |
 
 ## Atenção
 
 - **Good night** não é cumprimento: é despedida, usado para "boa noite, vou dormir".
-- *How are you?* muitas vezes é só um "oi". A resposta esperada é curta: *Good, thanks!*
+- _How are you?_ muitas vezes é só um "oi". A resposta esperada é curta: _Good, thanks!_

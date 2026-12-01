@@ -19,11 +19,11 @@ quiz:
     answer: 1
 ---
 
-| Despedida | Uso |
-| --- | --- |
-| Bye / Goodbye | Neutro |
-| See you (later / tomorrow) | Quando vão se ver de novo |
-| Take care | Carinhoso, "se cuida" |
-| Have a nice day | Educado, comum no comércio |
-| Good night | À noite, encerrando o dia |
-| See ya! | Bem informal |
+| Despedida                  | Uso                        |
+| -------------------------- | -------------------------- |
+| Bye / Goodbye              | Neutro                     |
+| See you (later / tomorrow) | Quando vão se ver de novo  |
+| Take care                  | Carinhoso, "se cuida"      |
+| Have a nice day            | Educado, comum no comércio |
+| Good night                 | À noite, encerrando o dia  |
+| See ya!                    | Bem informal               |
