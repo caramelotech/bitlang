@@ -162,6 +162,10 @@ a:hover {
   outline: 1px solid rgb(0 0 0 / 0.1);
   outline-offset: -1px;
 }
+/* VisualBits em tabela: no celular a coluna da imagem não pode encolher demais */
+.prose-bit td img {
+  @apply min-w-20;
+}
 .prose-bit a {
   @apply text-accent-ink underline;
 }
