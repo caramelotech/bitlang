@@ -42,7 +42,7 @@ export default async function TopicPage({ params }: PageProps<"/library/[area]/[
       </PageHeader>
       <section className="wrap flex flex-wrap items-start gap-8 py-12">
         <div className="card flex min-w-0 flex-[2_1_480px] flex-col gap-5">
-          <BitBar bitIds={topic.bits.map((b) => b.id)} showCount />
+          <BitBar bits={topic.bits} showCount linked />
           <BitList bits={topic.bits} />
         </div>
         <aside className="flex min-w-0 flex-[1_1_280px] flex-col gap-4">

@@ -13,7 +13,7 @@ Assim como informações complexas são representadas por combinações de bits,
 | Código | Princípio | Como aparece no produto |
 | --- | --- | --- |
 | 0001 | Microlearning | Cada Bit tem um objetivo só e leva cerca de 5 minutos |
-| 0010 | Active Recall | FlashBits e BitQuiz ao final de cada Bit |
+| 0010 | Active Recall | FlashBits e BitQuiz ao final de cada Bit; terminar o Teste rápido conclui o Bit ([fluxo-do-bit.md](fluxo-do-bit.md)) |
 | 0011 | Spaced Repetition | BitRecall agenda revisões de FlashBits já vistos |
 | 0100 | Visual Learning | VisualBits: imagens, tabelas e exemplos no corpo do Bit |
 | 0101 | Self-paced Learning | Sem login, sem prazos; o progresso fica no navegador |

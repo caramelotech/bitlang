@@ -48,7 +48,23 @@ a:hover {
   @apply rounded-card border-line bg-surface box-border border p-6;
 }
 @utility btn {
-  @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-[10px] px-[18px] py-3 text-[15px] font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+  @apply focus-visible:outline-ink inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-[10px] px-[18px] py-3 text-[15px] font-semibold transition-[color,background-color,border-color,transform] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+/* Entrada curta de algo que acabou de aparecer (ex.: "Bit concluído" + Próximo) */
+@utility appear {
+  animation: appear 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .appear {
+    animation: none;
+  }
 }
 @utility btn-dark {
   @apply btn bg-ink hover:bg-ink-2 text-white hover:text-white;

@@ -50,7 +50,7 @@ export function HeroProgressCard({ topics }: Props) {
             {topic.title}
           </Link>
         </div>
-        <BitBar bitIds={topic.bits.map((b) => b.id)} showCount />
+        <BitBar bits={topic.bits} showCount linked />
         <BitList bits={topic.bits} compact />
         {next ? (
           <Link href={bitHref(next.id)} className="btn-dark">

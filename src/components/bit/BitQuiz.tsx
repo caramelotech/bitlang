@@ -12,9 +12,11 @@ type Props = {
   label?: string;
   /** Texto extra por pergunta (ex.: título do Bit de origem no BitTest). */
   sources?: string[];
+  /** Chamado quando a última pergunta é respondida, com o % de acertos. */
+  onFinish?: (percent: number) => void;
 };
 
-export function BitQuiz({ questions, scoreKey, label = "BitQuiz", sources }: Props) {
+export function BitQuiz({ questions, scoreKey, label = "BitQuiz", sources, onFinish }: Props) {
   const best = useProgress().quizScores[scoreKey];
   const [answers, setAnswers] = useState<(number | null)[]>(() => questions.map(() => null));
   const answered = answers.filter((a) => a !== null).length;
@@ -29,6 +31,7 @@ export function BitQuiz({ questions, scoreKey, label = "BitQuiz", sources }: Pro
     if (next.every((a) => a !== null)) {
       const score = Math.round((next.filter((a, i) => a === questions[i].answer).length / questions.length) * 100);
       saveQuizScore(scoreKey, score);
+      onFinish?.(score);
     }
   }
 

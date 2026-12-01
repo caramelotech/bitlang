@@ -53,7 +53,7 @@ export default async function AreaPage({ params }: PageProps<"/library/[area]">)
                   <span className="font-display text-[26px] font-bold tracking-[-0.02em]">{t.title}</span>
                   <span className="text-ink-2">{t.description}</span>
                 </div>
-                <BitBar bitIds={t.bits.map((b) => b.id)} height={14} showCount />
+                <BitBar bits={t.bits} height={14} showCount />
               </Link>
             ))}
           </div>

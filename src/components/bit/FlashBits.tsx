@@ -50,7 +50,7 @@ export function FlashBits({ cards }: { cards: Flashcard[] }) {
           onClick={() => setIndex((i) => i - 1)}
           disabled={index === 0}
         >
-          Anterior
+          Card anterior
         </button>
         <span className="label text-muted">
           {index + 1} / {cards.length}
@@ -61,7 +61,7 @@ export function FlashBits({ cards }: { cards: Flashcard[] }) {
           onClick={() => setIndex((i) => i + 1)}
           disabled={index === cards.length - 1}
         >
-          Próximo
+          Próximo card
         </button>
       </div>
     </div>

@@ -2,11 +2,10 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { BitQuiz } from "@/components/bit/BitQuiz";
-import { CompleteBitButton } from "@/components/bit/CompleteBitButton";
+import { BitPractice } from "@/components/bit/BitPractice";
 import { FlashBits } from "@/components/bit/FlashBits";
 import { Breadcrumbs } from "@/components/PageHeader";
-import { BitBar } from "@/components/progress/BitBar";
+import { BitBar, BitCount } from "@/components/progress/BitBar";
 import { getAllTopics, getArea, getBit, getBits, getTopic } from "@/lib/content";
 import { bitHref, topicHref, withBasePath } from "@/lib/site";
 
@@ -46,8 +45,11 @@ export default async function BitPage({ params }: PageProps<"/library/[area]/[to
             { label: `Bit ${String(position + 1).padStart(2, "0")}` },
           ]}
         />
-        <div className="max-w-[420px]">
-          <BitBar bitIds={topic.bits.map((b) => b.id)} currentId={bit.id} height={10} />
+        <div className="flex max-w-[520px] flex-col gap-1.5">
+          <BitBar bits={topic.bits} currentId={bit.id} height={10} linked />
+          <span className="text-muted text-sm">
+            <BitCount bitIds={topic.bits.map((b) => b.id)} />
+          </span>
         </div>
       </div>
 
@@ -98,18 +100,7 @@ export default async function BitPage({ params }: PageProps<"/library/[area]/[to
         </aside>
       </div>
 
-      {bit.quiz.length > 0 && (
-        <section className="flex max-w-[760px] flex-col gap-3" aria-labelledby="bitquiz">
-          <h2 id="bitquiz" className="h2 text-[28px] sm:text-[32px]">
-            Teste rápido
-          </h2>
-          <BitQuiz questions={bit.quiz} scoreKey={bit.id} />
-        </section>
-      )}
-
-      <div className="border-line border-t pt-8">
-        <CompleteBitButton bitId={bit.id} flashcardCount={bit.flashcards.length} next={next} />
-      </div>
+      <BitPractice bitId={bit.id} flashcardCount={bit.flashcards.length} questions={bit.quiz} next={next} />
     </article>
   );
 }

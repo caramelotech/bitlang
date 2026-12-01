@@ -7,6 +7,7 @@ Registro das decisões tomadas na exploração inicial do projeto. Cada arquivo 
 | [produto.md](produto.md) | Conceito, filosofia, hierarquia do conhecimento e vocabulário enxuto do MVP |
 | [design.md](design.md) | Tokens, tipografia, componentes e telas extraídos do design no Claude Design |
 | [arquitetura.md](arquitetura.md) | Stack, estrutura de pastas, renderização estática e persistência no navegador |
+| [fluxo-do-bit.md](fluxo-do-bit.md) | Como um Bit é concluído, a ação única no fim e a barra de Bits navegável |
 | [conteudo.md](conteudo.md) | Como escrever um Bit (frontmatter, FlashBits, BitQuiz) e organizar tópicos |
 | [audio.md](audio.md) | Pesquisa sobre Pronunciation e Listening de forma gratuita |
 | [roadmap.md](roadmap.md) | O que entra no MVP e o que fica para depois |
