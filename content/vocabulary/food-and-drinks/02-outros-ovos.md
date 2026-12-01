@@ -50,5 +50,5 @@ quiz:
 
 ## Atenção
 
-- _Eggs_ é sempre plural quando são vários: \*scrambled **eggs\***, nunca _scrambled egg_ para um prato cheio.
+- _Eggs_ é sempre plural quando são vários: _scrambled **eggs**_, nunca _scrambled egg_ para um prato cheio.
 - _Omelet_ é a grafia americana; _omelette_, a britânica. As duas estão certas.

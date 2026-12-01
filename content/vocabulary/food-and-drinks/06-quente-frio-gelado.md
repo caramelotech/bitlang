@@ -61,6 +61,6 @@ _Iced coffee_ é café quente que esfria no gelo. _Cold brew_ nunca foi quente: 
 ## Pedindo
 
 - _Can I get an **iced latte**?_ - Pode ser um latte gelado?
-- **\*No ice**, please.\* / **\*Light ice**, please.\* - Sem gelo. / Pouco gelo.
+- _**No ice**, please._ / _**Light ice**, please._ - Sem gelo. / Pouco gelo.
 - _Is the water **cold** or **room temperature**?_ - A água é gelada ou natural?
 - _Sweetened or **unsweetened**?_ - Adoçado ou sem açúcar?
