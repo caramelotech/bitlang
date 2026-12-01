@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { completeBit, useProgress } from "@/lib/progress";
 import type { QuizQuestion } from "@/lib/types";
 import { BitQuiz } from "./BitQuiz";
@@ -18,7 +17,6 @@ type Props = {
  * Terminar o teste conclui o Bit; só então aparece o botão de avançar.
  */
 export function BitPractice({ bitId, flashcardCount, questions, next }: Props) {
-  const router = useRouter();
   const done = Boolean(useProgress().completedBits[bitId]);
   const hasQuiz = questions.length > 0;
 
@@ -49,16 +47,9 @@ export function BitPractice({ bitId, flashcardCount, questions, next }: Props) {
         ) : hasQuiz ? (
           <span className="text-muted text-[15px]">Termine o teste rápido para liberar o próximo Bit.</span>
         ) : (
-          <button
-            type="button"
-            className="btn-dark ml-auto"
-            onClick={() => {
-              completeBit(bitId, flashcardCount);
-              router.push(next.href);
-            }}
-          >
+          <Link href={next.href} className="btn-dark ml-auto" onClick={() => completeBit(bitId, flashcardCount)}>
             Concluir e seguir: {next.label.replace(/^Próximo: /, "")} <span aria-hidden="true">→</span>
-          </button>
+          </Link>
         )}
       </div>
     </div>
