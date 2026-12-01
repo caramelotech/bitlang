@@ -62,7 +62,7 @@ export function BitQuiz({ questions, scoreKey, label = "BitQuiz", sources, onFin
                   <button
                     key={oi}
                     type="button"
-                    className={`min-h-11 rounded-lg border px-4 py-2.5 text-left ${cls} ${chosen === null ? "hover:border-ink cursor-pointer" : "cursor-default"}`}
+                    className={`min-h-11 rounded-lg border px-4 py-2.5 text-left ${cls} ${chosen === null ? "pressable hover:border-ink" : "cursor-default"}`}
                     onClick={() => choose(qi, oi)}
                     aria-disabled={chosen !== null}
                   >

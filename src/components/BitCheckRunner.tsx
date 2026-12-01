@@ -135,7 +135,7 @@ export function BitCheckRunner({ questions, topics }: { questions: BitCheckQuest
             <button
               key={`${step}-${oi}`}
               type="button"
-              className="border-line-strong bg-surface hover:border-ink min-h-12 cursor-pointer rounded-[10px] border px-4 py-3 text-left"
+              className="pressable border-line-strong bg-surface hover:border-ink min-h-12 rounded-[10px] border px-4 py-3 text-left"
               onClick={() => answer(oi)}
             >
               <InlineMd text={opt} />

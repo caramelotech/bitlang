@@ -23,6 +23,19 @@
   --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 
   --radius-card: 14px;
+
+  /* Curva padrão de entrada e resposta (substitui o ease-out do Tailwind) */
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Tokens de movimento (docs/design.md#movimento). Use só estes. */
+:root {
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-in: cubic-bezier(0.3, 0, 1, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 150ms; /* hover, press, troca de cor */
+  --duration-base: 200ms; /* algo que aparece */
+  --duration-slow: 300ms; /* virar o FlashBit */
 }
 
 body {
@@ -35,6 +48,19 @@ a:hover {
   color: var(--color-accent-ink);
 }
 
+/* Em @layer base para não sobrescrever as transições e o foco das utilidades (btn, card) */
+@layer base {
+  a {
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+  /* Foco visível em todo controle, não só nos .btn */
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+}
+
 @utility wrap {
   @apply mx-auto box-border w-full max-w-[1200px] px-4 sm:px-8;
 }
@@ -45,15 +71,15 @@ a:hover {
   @apply font-display m-0 text-[32px] leading-[1.08] font-bold tracking-[-0.02em] sm:text-[44px];
 }
 @utility card {
-  @apply rounded-card border-line bg-surface box-border border p-6;
+  @apply rounded-card border-line bg-surface box-border border p-6 transition-[border-color,background-color,color] duration-150 ease-out;
 }
 @utility btn {
-  @apply focus-visible:outline-ink inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-[10px] px-[18px] py-3 text-[15px] font-semibold transition-[color,background-color,border-color,transform] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-50;
+  @apply focus-visible:outline-ink inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-[10px] px-[18px] py-3 text-[15px] font-semibold transition-[color,background-color,border-color,scale] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-50;
 }
 
 /* Entrada curta de algo que acabou de aparecer (ex.: "Bit concluído" + Próximo) */
 @utility appear {
-  animation: appear 200ms cubic-bezier(0.2, 0, 0, 1);
+  animation: appear var(--duration-base) var(--ease-out);
 }
 @keyframes appear {
   from {
@@ -61,9 +87,21 @@ a:hover {
     transform: translateY(4px);
   }
 }
+/* Resposta ao toque em controles que não são .btn (opções de quiz, BitCheck) */
+@utility pressable {
+  @apply cursor-pointer transition-[border-color,background-color,color,scale] duration-150 ease-out active:scale-[0.98];
+}
 @media (prefers-reduced-motion: reduce) {
   .appear {
     animation: none;
+  }
+  /* sem zoom no clique; a troca de cor continua */
+  .btn,
+  .btn-dark,
+  .btn-accent,
+  .btn-outline,
+  .pressable {
+    scale: none !important;
   }
 }
 @utility btn-dark {
@@ -118,8 +156,11 @@ a:hover {
 .prose-bit tr:last-child td {
   @apply border-b-0;
 }
+/* Contorno interno translúcido: funciona sobre qualquer cor da imagem */
 .prose-bit img {
-  @apply border-line rounded-[10px] border;
+  @apply rounded-[10px];
+  outline: 1px solid rgb(0 0 0 / 0.1);
+  outline-offset: -1px;
 }
 .prose-bit a {
   @apply text-accent-ink underline;
@@ -130,8 +171,12 @@ a:hover {
   perspective: 1200px;
 }
 .flip-inner {
-  transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition: transform var(--duration-slow) var(--ease-out);
   transform-style: preserve-3d;
+}
+/* Virada pelo teclado (Enter/Espaço) é instantânea */
+.flip-inner[data-instant="true"] {
+  transition: none;
 }
 .flip-inner[data-flipped="true"] {
   transform: rotateY(180deg);
