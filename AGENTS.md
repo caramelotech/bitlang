@@ -47,6 +47,7 @@ This Next.js version may differ from what you know. When in doubt, check the bun
 content/                    # all learning content (no code needed to add content)
   areas.json                # areas shown in the BitLibrary, in order
   bitcheck.json             # placement test questions (CEFR level per question)
+  tips.json                 # tips page: routine, habits, YouTube channels, podcasts
   <area>/<topic>/topic.json # topic (BitPack) metadata
   <area>/<topic>/NN-<slug>.md  # one Bit per file, ordered by numeric prefix
 docs/                       # product, design and architecture docs (pt-BR)
@@ -71,6 +72,7 @@ src/lib/site.ts             # site constants, href helpers, withBasePath
 | `/library/[area]/[topic]/test/` | BitTest of the topic |
 | `/bitcheck/` | Placement test |
 | `/recall/` | BitRecall: spaced repetition (Leitner) |
+| `/tips/` | Study tips, daily routine, YouTube channels and podcasts (from `content/tips.json`) |
 
 ## Conventions
 

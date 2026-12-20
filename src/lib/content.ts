@@ -3,7 +3,7 @@ import "server-only";
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
-import type { Area, Bit, BitCheckQuestion, BitMeta, Flashcard, QuizQuestion, Topic } from "./types";
+import type { Area, Bit, BitCheckQuestion, BitMeta, Flashcard, QuizQuestion, Tips, Topic } from "./types";
 
 const CONTENT_DIR = path.join(process.cwd(), "content");
 
@@ -95,6 +95,10 @@ export function getAllTopics(): Topic[] {
 
 export function getBitCheck(): BitCheckQuestion[] {
   return readJson<BitCheckQuestion[]>(path.join(CONTENT_DIR, "bitcheck.json"));
+}
+
+export function getTips(): Tips {
+  return readJson<Tips>(path.join(CONTENT_DIR, "tips.json"));
 }
 
 /** Todos os FlashBits, indexados por cardId, para o BitRecall. */

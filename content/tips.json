@@ -1,0 +1,157 @@
+{
+  "routine": {
+    "title": "1 hora de inglês",
+    "credit": {
+      "label": "Deborah Oliveira (@be.lingue)",
+      "url": "https://www.instagram.com/be.lingue/"
+    },
+    "steps": [
+      {
+        "minutes": 10,
+        "title": "Assista",
+        "text": "Assista ao trecho de um vídeo ou série em inglês **de 2 a 3 vezes**."
+      },
+      {
+        "minutes": 5,
+        "title": "Anote",
+        "text": "Tome nota das **palavras novas ou desconhecidas**."
+      },
+      {
+        "minutes": 15,
+        "title": "Use",
+        "text": "Faça frases com as palavras novas que aprendeu e **aplique-as em um contexto real**."
+      },
+      {
+        "minutes": 30,
+        "title": "Fale",
+        "text": "Assista ao trecho novamente e pratique o *shadowing* com as falas e/ou **leia as suas frases em voz alta** para praticar a pronúncia das palavras."
+      }
+    ],
+    "short": "Se não tem 60 minutos, pode fazer 15. O importante é fazer **algo** pelo seu inglês todos os dias."
+  },
+  "tips": [
+    {
+      "title": "Pouco todo dia vence muito de vez em quando",
+      "text": "15 minutos diários rendem mais do que 3 horas no domingo. O BitStreak conta os dias seguidos de estudo para ajudar a manter o ritmo.",
+      "cta": { "label": "Começar um Bit", "href": "/library/" }
+    },
+    {
+      "title": "Comece pelo seu nível",
+      "text": "Conteúdo fácil demais entedia e difícil demais desanima. Descubra seu ponto de partida antes de escolher o material.",
+      "cta": { "label": "Fazer o BitCheck", "href": "/bitcheck/" }
+    },
+    {
+      "title": "Recupere em vez de reler",
+      "text": "Tentar lembrar a resposta antes de vê-la fixa muito mais do que reler a explicação. Revise em intervalos cada vez maiores.",
+      "cta": { "label": "Abrir o BitRecall", "href": "/recall/" }
+    },
+    {
+      "title": "Aprenda blocos, não palavras soltas",
+      "text": "Guarde a expressão inteira: *make a decision*, *take a break*, *I'm looking forward to it*. Assim você já aprende como a palavra é usada."
+    },
+    {
+      "title": "Consuma o que você já gosta",
+      "text": "Séries, jogos, música, documentação técnica: troque o idioma para o inglês. Comece com legenda em inglês, não em português."
+    },
+    {
+      "title": "Fale em voz alta, mesmo sozinho",
+      "text": "Repita falas imitando ritmo e entonação (*shadowing*) e grave a sua voz para comparar com o original."
+    },
+    {
+      "title": "Escreva pouco, mas sempre",
+      "text": "Um diário de 3 frases sobre o seu dia já obriga você a buscar palavras que realmente usa."
+    },
+    {
+      "title": "Erre sem medo",
+      "text": "Errar faz parte de aprender. Quem espera falar perfeito para começar nunca começa."
+    }
+  ],
+  "youtube": [
+    {
+      "name": "BBC Learning English",
+      "url": "https://www.youtube.com/@bbclearningenglish",
+      "language": "en",
+      "description": "Vídeos curtos de gramática, vocabulário, pronúncia e notícias, do básico ao avançado. Inglês britânico."
+    },
+    {
+      "name": "English with Lucy",
+      "url": "https://www.youtube.com/@EnglishwithLucy",
+      "language": "en",
+      "description": "Pronúncia, vocabulário e gramática com explicações claras. Inglês britânico."
+    },
+    {
+      "name": "Rachel's English",
+      "url": "https://www.youtube.com/@rachelsenglish",
+      "language": "en",
+      "description": "Referência em pronúncia do inglês americano: sons, ritmo, entonação e ligação entre palavras."
+    },
+    {
+      "name": "Speak English With Vanessa",
+      "url": "https://www.youtube.com/@SpeakEnglishWithVanessa",
+      "language": "en",
+      "description": "Inglês americano do dia a dia, com foco em conversação e expressões naturais."
+    },
+    {
+      "name": "mmmEnglish",
+      "url": "https://www.youtube.com/@mmmEnglish_Emma",
+      "language": "en",
+      "description": "Pronúncia, gramática e inglês para conversas e trabalho, com aulas bem estruturadas."
+    },
+    {
+      "name": "English in Brazil by Carina Fragozo",
+      "url": "https://www.youtube.com/channel/UCcNm9fM9V5wf-0PZVmkM08g",
+      "language": "pt",
+      "description": "Professora e doutora em Linguística pela USP. Pronúncia, vocabulário e dicas pensadas para brasileiros."
+    },
+    {
+      "name": "Mairo Vergara",
+      "url": "https://www.youtube.com/@MairoVergara",
+      "language": "pt",
+      "description": "Dicas de como aprender inglês sozinho, com trechos de filmes e séries, expressões e vocabulário."
+    },
+    {
+      "name": "Teacher Allie",
+      "url": "https://www.youtube.com/@teacherallie",
+      "language": "pt",
+      "description": "Professora americana que ensina em português: pronúncia, expressões e diferenças culturais."
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "6 Minute English",
+      "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+      "language": "en",
+      "description": "Da BBC. Episódios de 6 minutos sobre temas atuais, com transcrição e lista de vocabulário."
+    },
+    {
+      "name": "The English We Speak",
+      "url": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak",
+      "language": "en",
+      "description": "Da BBC. Episódios curtíssimos, cada um explicando uma expressão do inglês do dia a dia."
+    },
+    {
+      "name": "All Ears English",
+      "url": "https://www.allearsenglish.com/",
+      "language": "en",
+      "description": "Conversas naturais sobre expressões, cultura e situações reais. Inglês americano."
+    },
+    {
+      "name": "Luke's English Podcast",
+      "url": "https://teacherluke.co.uk/",
+      "language": "en",
+      "description": "Episódios longos e descontraídos para quem já está no intermediário. Inglês britânico."
+    },
+    {
+      "name": "Real Life English for Brazilians",
+      "url": "https://reallifeglobal.com/real-life-english-for-brazilians",
+      "language": "pt",
+      "description": "Podcast bilíngue feito para brasileiros, misturando explicação em português e prática em inglês."
+    },
+    {
+      "name": "Inglês Nu e Cru Rádio",
+      "url": "https://podcasts.apple.com/podcast/id1309639265",
+      "language": "pt",
+      "description": "Um professor americano e uma brasileira conversam sobre um tema e os erros mais comuns de brasileiros."
+    }
+  ]
+}

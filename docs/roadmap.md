@@ -14,6 +14,7 @@
 - [x] BitStreak
 - [x] Conteúdo inicial: Grammar (Verb to be), Vocabulary e Tech English
 - [x] Deploy no GitHub Pages com workflow de CI
+- [x] Página de dicas: rotina diária, hábitos, canais do YouTube e podcasts
 
 ## Próximos passos
 

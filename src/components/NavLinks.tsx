@@ -21,6 +21,9 @@ export function NavLinks() {
       <Link href="/recall/" className={item} aria-current={current("/recall")}>
         BitRecall <RecallBadge />
       </Link>
+      <Link href="/tips/" className={item} aria-current={current("/tips")}>
+        Dicas
+      </Link>
       <Link href="/#anatomia" className={item}>
         Como funciona
       </Link>

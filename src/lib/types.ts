@@ -45,3 +45,24 @@ export type Topic = {
 };
 
 export type BitCheckQuestion = QuizQuestion & { level: Level };
+
+/** content/tips.json: página de dicas (/tips/). */
+export type Resource = {
+  name: string;
+  url: string;
+  /** Idioma em que o conteúdo é apresentado */
+  language: "en" | "pt";
+  description: string;
+};
+
+export type Tips = {
+  routine: {
+    title: string;
+    credit: { label: string; url: string };
+    steps: { minutes: number; title: string; text: string }[];
+    short: string;
+  };
+  tips: { title: string; text: string; cta?: { label: string; href: string } }[];
+  youtube: Resource[];
+  podcasts: Resource[];
+};

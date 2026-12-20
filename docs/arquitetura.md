@@ -26,6 +26,7 @@ bitlang/
 ├── content/                  # todo o conteúdo didático
 │   ├── areas.json            # lista e ordem das áreas
 │   ├── bitcheck.json         # perguntas do teste de nivelamento
+│   ├── tips.json             # página de dicas (rotina, hábitos, canais, podcasts)
 │   └── <area>/<topico>/
 │       ├── topic.json        # título, nível, descrição, ordem dos Bits
 │       └── NN-<bit>.md       # um arquivo por Bit
@@ -51,6 +52,7 @@ bitlang/
 | `/library/[area]/[topic]/test` | BitTest do tópico (reúne os quizzes dos Bits) |
 | `/bitcheck` | Teste de nivelamento |
 | `/recall` | BitRecall: revisão espaçada |
+| `/tips` | Dicas: rotina diária, hábitos de estudo, canais do YouTube e podcasts |
 
 Todas as rotas dinâmicas usam `generateStaticParams`, então o build gera um HTML por Bit. Rotas em inglês curto para combinar com o vocabulário do produto.
 

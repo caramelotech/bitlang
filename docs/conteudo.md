@@ -67,3 +67,13 @@ Explicação curta, exemplos e tabelas em Markdown.
 - **3 a 5 FlashBits e 2 a 4 perguntas de quiz** por Bit.
 - **VisualBits**: imagens em `public/visualbits/<area>/` referenciadas com caminho absoluto (`![descrição](/visualbits/grammar/verb-to-be.png)`). Sempre com texto alternativo. Use apenas imagens próprias ou com licença livre e cite a fonte.
 - Texto em pt-BR, use hífen (-) em vez de travessão.
+
+## Página de dicas
+
+A página `/tips/` lê tudo de `content/tips.json`:
+
+- `routine`: a rotina de "1 hora de inglês", em etapas com `minutes`, `title` e `text`. O relógio é desenhado na proporção dos minutos, então basta editar os números. Mantenha o crédito (`credit`) quando a rotina vier de outra pessoa.
+- `tips`: hábitos de estudo. `cta` é opcional e aponta para uma rota interna (com barra no fim).
+- `youtube` e `podcasts`: indicações com `name`, `url`, `language` (`en` ou `pt`, idioma em que o conteúdo é apresentado) e uma `description` curta.
+
+Critérios para indicar um canal ou podcast: gratuito, ativo, focado em quem aprende inglês e com link conferido. `text` e `description` aceitam só `*itálico*` e `**negrito**`.
