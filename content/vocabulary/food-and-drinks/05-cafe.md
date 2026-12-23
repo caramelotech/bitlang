@@ -33,7 +33,7 @@ quiz:
     explanation: "Tamanho de bebida é *small*, *medium* ou *large*."
 ---
 
-|                                                                                               | Em inglês            | O que é                                |
+| Imagem                                                                                        | Em inglês            | O que é                                |
 | --------------------------------------------------------------------------------------------- | -------------------- | -------------------------------------- |
 | ![Xícara pequena de espresso com crema](/visualbits/vocabulary/food/espresso.svg)             | **espresso**         | Café curto e forte, na xícara pequena  |
 | ![Caneca de café preto, sem leite](/visualbits/vocabulary/food/black-coffee.svg)              | **black coffee**     | Café puro, sem leite                   |

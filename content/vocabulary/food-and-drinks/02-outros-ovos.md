@@ -33,7 +33,7 @@ quiz:
     explanation: "Mexido, para ovos, é sempre *scrambled*."
 ---
 
-|                                                                                                                | Em inglês                     | Em português                              |
+| Imagem                                                                                                         | Em inglês                     | Em português                              |
 | -------------------------------------------------------------------------------------------------------------- | ----------------------------- | ----------------------------------------- |
 | ![Ovo cozido com gema mole, servido no porta-ovo com torrada](/visualbits/vocabulary/food/egg-soft-boiled.svg) | **soft-boiled**               | Cozido com gema mole (uns 6 minutos)      |
 | ![Ovo cozido cortado ao meio, com a gema cremosa](/visualbits/vocabulary/food/egg-jammy.svg)                   | **medium-boiled** / **jammy** | Cozido com gema cremosa (uns 8 minutos)   |

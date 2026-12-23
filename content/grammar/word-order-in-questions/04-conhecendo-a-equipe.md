@@ -50,7 +50,7 @@ No primeiro dia, comece por temas do trabalho. Se a conversa fluir, você pode p
 | Conselho (_advice_)                | What advice do you have for new team members? | Que conselho você tem para os novos membros da equipe? |
 | Gostos (_hobbies_)                 | What do you like to do after work?            | O que você gosta de fazer depois do trabalho?          |
 
-### Dois usos de _like_
+## Dois usos de _like_
 
 - _What's your new team like?_ pede uma descrição. _They're friendly and quick to help._ (São simpáticos e ajudam prontamente.)
 - _What do you like about your new team?_ pergunta do que a pessoa gosta. _I like our weekly coffee breaks._ (Gosto das nossas pausas semanais para o café.)

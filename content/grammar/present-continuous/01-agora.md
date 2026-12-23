@@ -34,7 +34,7 @@ O **present continuous** conta o que está **em andamento**: começou e ainda n�
 
 > **sujeito + am / is / are + verbo-ing**
 
-|                                                                                                             | Em inglês                         | Em português                   |
+| Imagem                                                                                                      | Em inglês                         | Em português                   |
 | ----------------------------------------------------------------------------------------------------------- | --------------------------------- | ------------------------------ |
 | ![Pessoa lendo um livro](/visualbits/grammar/present-continuous/reading.svg)                                | _She's **reading**._              | Ela está lendo.                |
 | ![Pessoa escrevendo num caderno](/visualbits/grammar/present-continuous/writing.svg)                        | _He's **writing** notes._         | Ele está escrevendo anotações. |

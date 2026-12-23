@@ -45,7 +45,7 @@ Descrevendo a sala:
 
 ## Singular ou plural
 
-|                          | Uso                           | Exemplo                                     |
+| Forma                    | Uso                           | Exemplo                                     |
 | ------------------------ | ----------------------------- | ------------------------------------------- |
 | **There is** (_there's_) | uma coisa, ou algo incontável | _There's a window._ / _There's some water._ |
 | **There are**            | duas ou mais coisas           | _There are two plants._                     |

@@ -32,7 +32,7 @@ quiz:
 
 Os cardápios em inglês descrevem o prato pelo **particípio** do verbo de preparo: _grill_ vira _grilled_, _roast_ vira _roasted_. É só reconhecer o verbo.
 
-|                                                                                                         | Em inglês                 | Em português                 |
+| Imagem                                                                                                  | Em inglês                 | Em português                 |
 | ------------------------------------------------------------------------------------------------------- | ------------------------- | ---------------------------- |
 | ![Carne grelhada com marcas da grelha](/visualbits/vocabulary/food/grilled.svg)                         | **grilled**               | Grelhado                     |
 | ![Filé de peixe fritando na frigideira com pouco óleo](/visualbits/vocabulary/food/pan-fried.svg)       | **pan-fried** / **fried** | Frito na frigideira          |

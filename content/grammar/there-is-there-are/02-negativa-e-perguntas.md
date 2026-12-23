@@ -30,7 +30,7 @@ quiz:
 
 Para perguntar, **inverta**: _there is_ vira _**is there**_, _there are_ vira _**are there**_.
 
-|                   | Singular                          | Plural                              |
+| Tipo de frase     | Singular                          | Plural                              |
 | ----------------- | --------------------------------- | ----------------------------------- |
 | Afirmativa        | There **is** a gym.               | There **are** some gyms.            |
 | Negativa          | There **isn't** a gym.            | There **aren't** any gyms.          |

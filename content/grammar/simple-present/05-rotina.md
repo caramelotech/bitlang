@@ -38,7 +38,7 @@ quiz:
     explanation: "*In the morning*, *in the afternoon*, mas *at night*."
 ---
 
-|                                                                                                          | Em inglês                  | Em português             |
+| Imagem                                                                                                   | Em inglês                  | Em português             |
 | -------------------------------------------------------------------------------------------------------- | -------------------------- | ------------------------ |
 | ![Despertador tocando às sete da manhã](/visualbits/grammar/simple-present/wake-up.svg)                  | **wake up** / **get up**   | acordar / levantar       |
 | ![Escova de dentes com pasta e um copo](/visualbits/grammar/simple-present/brush-teeth.svg)              | **brush my teeth**         | escovar os dentes        |

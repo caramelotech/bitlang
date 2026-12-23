@@ -37,7 +37,7 @@ quiz:
 
 Do mais quente para o mais frio:
 
-|                                                                                                                       | Em inglês                | Em português                            |
+| Imagem                                                                                                                | Em inglês                | Em português                            |
 | --------------------------------------------------------------------------------------------------------------------- | ------------------------ | --------------------------------------- |
 | ![Xícara de chá quente soltando bastante vapor](/visualbits/vocabulary/food/hot.svg)                                  | **hot**                  | Quente                                  |
 | ![Xícara de chá morno, com um vapor bem fraco](/visualbits/vocabulary/food/lukewarm.svg)                              | **lukewarm** / **warm**  | Morno                                   |

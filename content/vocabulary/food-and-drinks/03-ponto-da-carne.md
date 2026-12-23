@@ -34,7 +34,7 @@ quiz:
 
 A pergunta clássica do garçom é _How would you like your steak?_ (ou _How would you like it cooked?_). A resposta é só o ponto: _Medium rare, please._
 
-|                                                                                                           | Em inglês                | Em português                        |
+| Imagem                                                                                                    | Em inglês                | Em português                        |
 | --------------------------------------------------------------------------------------------------------- | ------------------------ | ----------------------------------- |
 | ![Carne selada por fora e crua por dentro](/visualbits/vocabulary/food/steak-blue.svg)                    | **blue** / **very rare** | Selada: só a casca, crua por dentro |
 | ![Carne mal passada, vermelha por dentro](/visualbits/vocabulary/food/steak-rare.svg)                     | **rare**                 | Mal passada: vermelha por dentro    |

@@ -28,7 +28,7 @@ quiz:
     answer: 1
 ---
 
-|                                                                                | Em inglês                         | Em português          |
+| Imagem                                                                         | Em inglês                         | Em português          |
 | ------------------------------------------------------------------------------ | --------------------------------- | --------------------- |
 | ![Camiseta laranja de manga curta](/visualbits/vocabulary/clothes/t-shirt.svg) | _T-shirt_                         | camiseta              |
 | ![Calça comprida azul](/visualbits/vocabulary/clothes/pants.svg)               | _pants_ (US) / _trousers_ (UK)    | calça                 |

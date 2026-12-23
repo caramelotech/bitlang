@@ -49,7 +49,7 @@ Para perguntar, **can vai para antes do sujeito**. Nada de _do_:
 
 Na fala rápida, _can_ e _can't_ se distinguem mais pela **força** do que pelo "t" final, que quase some.
 
-|                           | Como soa     | Exemplo                               |
+| Forma                     | Como soa     | Exemplo                               |
 | ------------------------- | ------------ | ------------------------------------- |
 | **can** no meio da frase  | fraco, /kən/ | _I c'n DRIVE._ (a força vai no verbo) |
 | **can't**                 | forte        | _I CAN'T drive._                      |

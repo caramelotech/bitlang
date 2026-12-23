@@ -32,7 +32,7 @@ quiz:
     answer: 0
 ---
 
-|                                                                                      | Em inglês                             | Em português               |
+| Imagem                                                                               | Em inglês                             | Em português               |
 | ------------------------------------------------------------------------------------ | ------------------------------------- | -------------------------- |
 | ![Sofá laranja de três lugares](/visualbits/vocabulary/home/couch.svg)               | _couch_ / _sofa_                      | sofá                       |
 | ![Cama de casal com travesseiros](/visualbits/vocabulary/home/bed.svg)               | _bed_                                 | cama                       |

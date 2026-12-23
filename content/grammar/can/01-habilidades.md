@@ -36,7 +36,7 @@ quiz:
 
 > **sujeito + can / can't + verbo na forma base**
 
-|                                                                                                  | Em inglês                           | Em português                     |
+| Imagem                                                                                           | Em inglês                           | Em português                     |
 | ------------------------------------------------------------------------------------------------ | ----------------------------------- | -------------------------------- |
 | ![Pessoa nadando, com a cabeça fora da água](/visualbits/grammar/can/swim.svg)                   | _I **can swim**._                   | Eu sei nadar.                    |
 | ![Bicicleta](/visualbits/grammar/can/ride-a-bike.svg)                                            | _She **can't ride** a bike._        | Ela não sabe andar de bicicleta. |

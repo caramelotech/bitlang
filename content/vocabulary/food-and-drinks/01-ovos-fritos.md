@@ -29,7 +29,7 @@ quiz:
 
 Em lanchonetes americanas, pedir só _fried egg_ não basta: a pessoa vai perguntar **como** você quer. O segredo é a palavra **over** (virado) e o quanto a gema cozinha depois.
 
-|                                                                                                 | Em inglês         | Como fica                             |
+| Imagem                                                                                          | Em inglês         | Como fica                             |
 | ----------------------------------------------------------------------------------------------- | ----------------- | ------------------------------------- |
 | ![Ovo frito com a gema para cima, sem virar](/visualbits/vocabulary/food/egg-sunny-side-up.svg) | **sunny side up** | Não é virado. Gema para cima e mole.  |
 | ![Ovo frito virado, com a gema mole escorrendo](/visualbits/vocabulary/food/egg-over-easy.svg)  | **over easy**     | Virado rapidinho. Gema mole, escorre. |
