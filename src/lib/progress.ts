@@ -123,13 +123,6 @@ export function completeBit(bitId: string, flashcardCount: number): void {
   });
 }
 
-export function uncompleteBit(bitId: string): void {
-  write((s) => {
-    const { [bitId]: _removed, ...completedBits } = s.completedBits;
-    return { ...s, completedBits };
-  });
-}
-
 export function saveQuizScore(key: string, percent: number): void {
   write((s) => ({
     ...s,
@@ -152,10 +145,6 @@ export function reviewCard(cardId: string, correct: boolean): void {
 
 export function saveBitCheck(result: NonNullable<ProgressState["bitcheck"]>): void {
   write((s) => ({ ...s, bitcheck: result, streak: touchStreak(s) }));
-}
-
-export function resetProgress(): void {
-  write(() => EMPTY);
 }
 
 export function dueCards(s: ProgressState): string[] {
