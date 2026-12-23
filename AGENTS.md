@@ -27,16 +27,16 @@ npm run lint        # ESLint
 npm run typecheck   # next typegen + tsc (route types must be generated first)
 ```
 
-Run `npm run lint`, `npm run typecheck` and `npm run build` before considering a change done. There is no test suite yet.
+Run `npm run lint`, `npm run typecheck` and `npm run build` before considering a change done. `npm test` covers only the English detection in [src/lib/lang.ts](src/lib/lang.ts); there is no other test suite yet.
 
 To reproduce the GitHub Pages build locally, set `NEXT_PUBLIC_BASE_PATH=/bitlang`. In Git Bash on Windows also set `MSYS_NO_PATHCONV=1`, otherwise `/bitlang` is rewritten into a disk path.
 
 ## Stack
 
 - Next.js 16 (App Router), React 19, TypeScript strict
-- Tailwind CSS v4 with design tokens in [src/app/globals.css](src/app/globals.css) (`@theme`)
+- Tailwind CSS v4 with design tokens in [src/app/globals.css](src/app/globals.css) (`@theme`), mapped from the Caramelo Tech brand tokens in [src/app/tokens.css](src/app/tokens.css) and [src/app/familia.css](src/app/familia.css) (copies, do not edit)
 - Content: Markdown + YAML frontmatter via `gray-matter`, rendered with `react-markdown` + `remark-gfm` (no MDX)
-- Fonts via `next/font/google`: Space Grotesk (display), Inter (body), JetBrains Mono (labels)
+- Fonts via `next/font/google`: IBM Plex Sans (text and headings), IBM Plex Mono (labels)
 - npm (keep `package-lock.json` in sync)
 
 This Next.js version may differ from what you know. When in doubt, check the bundled docs in `node_modules/next/dist/docs/` (for example `PageProps<"/route">` and `LayoutProps` are generated global types, and `params` is a `Promise`).
@@ -86,9 +86,17 @@ src/lib/site.ts             # site constants, href helpers, withBasePath
 ### Styling
 
 - Use the design tokens (`bg-bg`, `bg-surface`, `text-ink`, `text-muted`, `bg-accent`, `text-accent-ink`, `border-line`, ...). Do not hardcode hex colors in components.
-- Text on `accent` is always `ink`, never white. Accent text on light backgrounds uses `accent-ink` (contrast).
-- Shared styles are Tailwind v4 `@utility` classes (`wrap`, `label`, `h2`, `card`, `btn-dark`, `btn-accent`, `btn-outline`, `bit`). In v4, `@apply` only works with `@utility`, not with classes in `@layer components`.
+- BitLang's caramelo always comes first for actions, progress and links. Content pages such as Tips may also use other brand colors, starting with `support` (mar). See [docs/design.md](docs/design.md).
+- `accent` (caramelo) is for the main action, at most one button per screen. Text on it is always `on-accent`. Accent text uses `accent-ink` (contrast).
+- Light and dark themes follow the system until the visitor picks one in `ThemeToggle` (`data-tema` on `<html>`). Theme-dependent tokens use `light-dark()`. `ink` flips with the theme, so dark blocks use the `night` utility, never `bg-ink`.
+- Shared styles are Tailwind v4 `@utility` classes (`wrap`, `label`, `h2`, `card`, `btn-accent`, `btn-secondary`, `btn-outline`, `tag`, `night`, `bit`). In v4, `@apply` only works with `@utility`, not with classes in `@layer components`.
 - Layouts must work at phone width (375px) without horizontal scroll. Touch targets at least 44px.
+
+### Accessibility
+
+- Target is WCAG 2.2 AA (see [PRODUCT.md](PRODUCT.md)).
+- Render content strings (titles, questions, flashcards) with `InlineMd`: it marks English with `lang="en"`. Pass `likelyEnglish` for flashcard backs and English quiz options. Bit bodies get the same through `rehypeEnglish`.
+- When an action removes the clicked button, move focus to the new content with `useMoveFocus`.
 
 ### Links and base path
 
@@ -107,6 +115,7 @@ The product terms are part of the identity: Bit, BitPack, BitLibrary, FlashBits,
 ### Writing
 
 - UI copy, docs and content are in **Brazilian Portuguese**; English examples inside Bits are, of course, in English. Code, identifiers and commit messages are in English.
+- Voice follows the Caramelo Tech brand manual: direct, concrete, "você" and "a gente". No jargon without an explanation, no promises without proof.
 - Use a hyphen (-) instead of an em dash (U+2014) in all texts.
 - Do not use `---` as a section separator in Markdown files (frontmatter delimiters are fine).
 
@@ -135,8 +144,8 @@ Short explanation in pt-BR, tables and examples.
 - One objective per Bit, readable in about 5 minutes; 3 to 5 flashcards and 2 to 4 quiz questions.
 - The Bit slug comes from the file name without the numeric prefix (`03-negativa.md` -> `negativa`). Renaming a file changes its URL and orphans stored progress for that Bit.
 - `title` and `objective` are required; the build fails without them.
-- Flashcard and quiz strings support only `*italic*` and `**bold**`.
-- Images go in `public/visualbits/<area>/`, always with alt text, only own or freely licensed images.
+- Flashcard and quiz strings support only `*italic*` and `**bold**`. Italic means English, everywhere in content.
+- Images go in `public/visualbits/<area>/<topic>/`, always with alt text, only own or freely licensed images.
 - An area with no topic folder appears as "Em breve". Listening and Speaking depend on the audio research in [docs/audio.md](docs/audio.md). Pronunciation Bits are text-only (IPA in `/.../`, stressed syllables in bold) until audio exists.
 
 ## Deploy

@@ -14,7 +14,7 @@
 | Framework | Next.js (App Router) com `output: "export"` | Gera HTML estático por rota; permite componentes interativos onde precisa |
 | Linguagem | TypeScript estrito | Padrão dos projetos Caramelo Tech |
 | Estilo | Tailwind CSS v4 com tokens em `@theme` | Tokens do design viram classes (`bg-accent`, `text-ink`) |
-| Fontes | `next/font/google` | Space Grotesk, Inter e JetBrains Mono self-hosted |
+| Fontes | `next/font/google` | IBM Plex Sans e IBM Plex Mono self-hosted |
 | Conteúdo | Markdown + frontmatter YAML (`gray-matter`) | Fácil de contribuir, mesmo formato dos labs |
 | Render de Markdown | `react-markdown` + `remark-gfm` | Tabelas e listas do GFM, sem MDX (sem código executável no conteúdo) |
 | Persistência | `localStorage` | Ver abaixo |

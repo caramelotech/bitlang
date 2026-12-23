@@ -39,7 +39,7 @@ Não existe mais o "Desfazer": como a conclusão vem do teste, ele não é neces
 
 - Cada traço da barra é um link para o Bit correspondente. Liberdade de navegação continua garantida: dá para pular ou voltar sem concluir.
 - Abaixo da barra: **"N de M Bits concluídos"**, em texto (o estado não depende só de cor).
-- Estados do traço: laranja = concluído; tracejado = Bit aberto ainda não concluído; laranja com anel = Bit aberto e concluído; borda cinza = pendente.
+- Estados do traço: caramelo = concluído; tracejado = Bit aberto ainda não concluído; caramelo com anel = Bit aberto e concluído; borda cinza = pendente.
 - Cada traço tem nome acessível com número, título e status (ex.: "Bit 03: Negativa: I am not, isn't (pendente)"), `aria-current="step"` no Bit aberto e o mesmo texto como dica ao passar o mouse.
 - A barra também é clicável na página do tópico e no card da Home. Na lista de tópicos da área ela continua só visual, porque o card inteiro já é um link.
 
@@ -55,7 +55,7 @@ Referência: skill `design:ux-motion-principles` (Caramelo Skills) e os padrões
 | --- | --- |
 | Staging / Hick's law | Uma ação principal por vez; antes eram duas concorrentes |
 | Fitts's law | O botão de avançar aparece logo abaixo da última pergunta, onde o olhar e o cursor já estão |
-| Secondary action / feedback | Ao concluir, o traço da barra fica laranja e aparece "Bit concluído"; a área é `aria-live`, então leitores de tela anunciam |
+| Secondary action / feedback | Ao concluir, o traço da barra fica caramelo e aparece "Bit concluído"; a área é `aria-live`, então leitores de tela anunciam |
 | Bigger hit areas | Cada traço tem 24px de altura clicável, mesmo com 10px de altura visual; botões continuam com 44px |
 | Erro não só por cor | Contagem em texto e status no nome acessível de cada traço |
 | Jakob's law | Barra segmentada clicável, como steppers e stories, já é um padrão conhecido |

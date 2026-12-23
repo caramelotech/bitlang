@@ -66,7 +66,18 @@ Explicação curta, exemplos e tabelas em Markdown.
 - **Explique em português, exemplifique em inglês.** Exemplos em inglês sempre com tradução quando ajudar.
 - **3 a 5 FlashBits e 2 a 4 perguntas de quiz** por Bit.
 - **VisualBits**: imagens em `public/visualbits/<area>/` referenciadas com caminho absoluto (`![descrição](/visualbits/grammar/verb-to-be.png)`). Sempre com texto alternativo. Use apenas imagens próprias ou com licença livre e cite a fonte.
+- **Tabelas**: dê um título a todas as colunas, inclusive a de imagens (`Imagem`). Seções do corpo começam em `##`.
 - Texto em pt-BR, use hífen (-) em vez de travessão.
+
+## Marcar o inglês
+
+O site marca o inglês com `lang="en"`, para que leitores de tela usem a pronúncia certa. Quem escreve só precisa seguir isto:
+
+- **Itálico é para inglês**: `*I can swim*` vira inglês em qualquer lugar. Em português, use negrito para dar ênfase.
+- Frases inteiras em inglês são reconhecidas sozinhas, no corpo, nos títulos, nos FlashBits e no quiz. Na dúvida, o texto fica como português.
+- Inglês no meio de uma frase em português só é marcado com itálico: `Em *Well, we can go*, o que *well* faz?`.
+
+A regra está em `src/lib/lang.ts`. Ao mudá-la, rode `npm test`.
 
 ## Página de dicas
 

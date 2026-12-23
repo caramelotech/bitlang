@@ -2,7 +2,9 @@
 
 **Small bits. Big knowledge.**
 
-Plataforma web open source de aprendizado de inglês em pequenas unidades de conhecimento, os **Bits**. Um projeto da [Caramelo Tech](https://caramelotech.com.br).
+Aprenda inglês em partes curtas, os **Bits**. Cada um ensina uma coisa só e termina com um teste rápido. O código e o conteúdo são abertos.
+
+Um projeto [Caramelo Tech](https://caramelotech.com.br).
 
 - **BitLibrary**: áreas, tópicos (BitPacks) e Bits escritos em Markdown
 - **FlashBits** e **BitQuiz** em cada Bit
