@@ -10,9 +10,9 @@ export const metadata: Metadata = { title: "Dicas para aprender inglês" };
 // Uma cor por etapa da rotina: mesma ordem no relógio e na legenda
 const STEP_COLORS = [
   { swatch: "bg-accent", css: "var(--color-accent)" },
-  { swatch: "bg-accent-ink", css: "var(--color-accent-ink)" },
-  { swatch: "bg-ink-2", css: "var(--color-ink-2)" },
+  { swatch: "bg-ink", css: "var(--color-ink)" },
   { swatch: "bg-line-strong", css: "var(--color-line-strong)" },
+  { swatch: "bg-support", css: "var(--color-support)" },
 ];
 
 const LANGUAGE_LABEL: Record<Resource["language"], string> = {
@@ -57,9 +57,9 @@ export default function TipsPage() {
             className="border-ink relative grid size-[220px] shrink-0 place-items-center rounded-full border-[6px] sm:size-[260px]"
             style={{ background: `conic-gradient(${stops.join(", ")})` }}
           >
-            <span className="bg-bg border-ink font-display grid size-[96px] place-items-center rounded-full border-[3px] text-center text-2xl leading-none font-bold">
+            <span className="bg-bg border-ink grid size-[96px] place-items-center rounded-full border-[3px] text-center text-2xl leading-none font-bold">
               {total}
-              <span className="label text-muted mt-1 block text-[10.5px]">min</span>
+              <span className="label text-muted mt-1 block">min</span>
             </span>
           </div>
 
@@ -69,7 +69,7 @@ export default function TipsPage() {
                 <span className="flex items-center gap-2.5">
                   <span className={`bit ${STEP_COLORS[i % STEP_COLORS.length].swatch}`} aria-hidden="true" />
                   <span className="label text-accent-ink">{String(s.minutes).padStart(2, "0")} min</span>
-                  <span className="font-display text-lg font-bold">{s.title}</span>
+                  <span className="text-lg font-bold">{s.title}</span>
                 </span>
                 <span className="text-ink-2 text-[15.5px] leading-[1.55]">
                   <InlineMd text={s.text} />
@@ -80,7 +80,7 @@ export default function TipsPage() {
         </div>
 
         <div className="flex flex-col gap-3">
-          <p className="bg-ink text-bg rounded-card m-0 p-6 text-[17px] leading-[1.55] [&_strong]:text-accent-on-dark">
+          <p className="bg-support-soft rounded-card m-0 p-6 text-[17px] leading-[1.55] [&_strong]:text-support">
             <InlineMd text={routine.short} />
           </p>
           <p className="text-muted m-0 text-sm">
@@ -105,8 +105,8 @@ export default function TipsPage() {
           <ul className="m-0 grid list-none grid-cols-[repeat(auto-fit,minmax(min(260px,100%),1fr))] gap-3 p-0">
             {tips.map((t, i) => (
               <li key={i} className="card bg-bg flex flex-col gap-2 p-5">
-                <span className="label text-muted">{bin(i + 1)}</span>
-                <h3 className="font-display m-0 text-lg leading-[1.25] font-bold">{t.title}</h3>
+                <span className="label text-support">{bin(i + 1)}</span>
+                <h3 className="m-0 text-lg leading-[1.25] font-bold">{t.title}</h3>
                 <p className="text-ink-2 m-0 text-[15px] leading-[1.55]">
                   <InlineMd text={t.text} />
                 </p>
@@ -178,10 +178,10 @@ function ResourceSection({
                 className="card hover:border-ink flex w-full flex-col gap-1.5 p-5"
               >
                 <span className="flex items-start justify-between gap-3">
-                  <span className="font-display text-lg leading-[1.25] font-bold">
+                  <span className="text-lg leading-[1.25] font-bold">
                     {r.name} <span aria-hidden="true">↗</span>
                   </span>
-                  <span className="label text-muted shrink-0 pt-1 text-[10.5px]">{LANGUAGE_LABEL[r.language]}</span>
+                  <span className="label text-muted shrink-0 pt-1">{LANGUAGE_LABEL[r.language]}</span>
                 </span>
                 <span className="text-muted text-[14.5px] leading-[1.5]">{r.description}</span>
               </a>

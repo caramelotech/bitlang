@@ -7,7 +7,7 @@ export function RecallBadge() {
   if (due === 0) return null;
   return (
     <span
-      className="bg-accent text-ink rounded-md px-1.5 py-0.5 font-mono text-[11px] font-semibold"
+      className="bg-accent text-on-accent rounded px-1.5 py-0.5 font-mono text-[13px] font-medium"
       aria-label={`${due} revisões pendentes`}
     >
       {due}

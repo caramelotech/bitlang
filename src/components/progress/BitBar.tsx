@@ -41,7 +41,7 @@ export function BitBar({ bits, currentId, height = 36, showCount = false, linked
           const segment = (
             <i
               aria-hidden="true"
-              className={`block w-full rounded-[5px] transition-[background-color,border-color,box-shadow] duration-150 ease-out ${
+              className={`block w-full rounded transition-[background-color,border-color,box-shadow] duration-150 ease-out ${
                 isDone ? "bg-accent" : isCurrent ? "border-ink border-2 border-dashed" : "border-line-strong border-2"
               } ${isDone && isCurrent && linked ? "ring-ink ring-2 ring-offset-2 ring-offset-bg" : ""} ${
                 linked && !isDone ? "group-hover:border-ink" : ""
@@ -58,7 +58,7 @@ export function BitBar({ bits, currentId, height = 36, showCount = false, linked
                   title={name}
                   aria-label={name}
                   aria-current={isCurrent ? "step" : undefined}
-                  className="group focus-visible:outline-ink block rounded-md focus-visible:outline-2 focus-visible:outline-offset-2"
+                  className="group block rounded"
                   style={{ paddingBlock: pad }}
                 >
                   {segment}

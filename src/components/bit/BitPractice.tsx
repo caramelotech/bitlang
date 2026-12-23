@@ -40,14 +40,14 @@ export function BitPractice({ bitId, flashcardCount, questions, next }: Props) {
             <span key="done" className="appear label text-accent-ink flex items-center gap-2">
               <i className="bit bg-accent size-4" aria-hidden="true" /> Bit concluído
             </span>
-            <Link key="next" href={next.href} className="appear btn-dark">
+            <Link key="next" href={next.href} className="appear btn-secondary">
               {next.label} <span aria-hidden="true">→</span>
             </Link>
           </>
         ) : hasQuiz ? (
           <span className="text-muted text-[15px]">Termine o teste rápido para liberar o próximo Bit.</span>
         ) : (
-          <Link href={next.href} className="btn-dark ml-auto" onClick={() => completeBit(bitId, flashcardCount)}>
+          <Link href={next.href} className="btn-secondary ml-auto" onClick={() => completeBit(bitId, flashcardCount)}>
             Concluir e seguir: {next.label.replace(/^Próximo: /, "")} <span aria-hidden="true">→</span>
           </Link>
         )}

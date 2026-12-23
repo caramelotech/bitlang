@@ -3,10 +3,13 @@ import { notFound } from "next/navigation";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { BitPractice } from "@/components/bit/BitPractice";
+import { InlineMd } from "@/components/InlineMd";
 import { FlashBits } from "@/components/bit/FlashBits";
+import { ScrollTable } from "@/components/bit/ScrollTable";
 import { Breadcrumbs } from "@/components/PageHeader";
 import { BitBar, BitCount } from "@/components/progress/BitBar";
 import { getAllTopics, getArea, getBit, getBits, getTopic } from "@/lib/content";
+import { rehypeEnglish } from "@/lib/rehypeEnglish";
 import { bitHref, topicHref, withBasePath } from "@/lib/site";
 
 export const dynamicParams = false;
@@ -57,19 +60,21 @@ export default async function BitPage({ params }: PageProps<"/library/[area]/[to
         <div className="flex min-w-0 flex-[2_1_560px] flex-col gap-6">
           <header className="flex flex-col gap-3">
             <span className="label text-muted">≈ {bit.minutes} min</span>
-            <h1 className="font-display m-0 text-[36px] leading-[1.08] font-bold tracking-[-0.025em] sm:text-[44px]">
-              {bit.title}
+            <h1 className="m-0 text-[36px] leading-[1.1] font-bold tracking-[-0.02em] sm:text-[44px]">
+              <InlineMd text={bit.title} />
             </h1>
-            <p className="bg-surface border-line text-ink-2 m-0 rounded-[10px] border px-4 py-3">
-              <strong className="text-ink">Objetivo:</strong> {bit.objective}
+            <p className="bg-surface border-line text-ink-2 m-0 rounded-lg border px-4 py-3">
+              <strong className="text-ink">Objetivo:</strong> <InlineMd text={bit.objective} />
             </p>
           </header>
           <div className="prose-bit">
             <Markdown
               remarkPlugins={[remarkGfm]}
+              rehypePlugins={[rehypeEnglish]}
               components={{
                 // eslint-disable-next-line @next/next/no-img-element -- export estático, sem otimização de imagem
                 img: ({ src, alt }) => <img src={typeof src === "string" ? withBasePath(src) : undefined} alt={alt ?? ""} loading="lazy" />,
+                table: ({ children }) => <ScrollTable>{children}</ScrollTable>,
                 a: ({ href, children }) => {
                   const external = href?.startsWith("http");
                   return (

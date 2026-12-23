@@ -2,7 +2,9 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { isEnglish } from "@/lib/lang";
 import { saveBitCheck, useProgress } from "@/lib/progress";
+import { useMoveFocus } from "@/lib/useMoveFocus";
 import type { BitCheckQuestion, Level } from "@/lib/types";
 import { InlineMd } from "./InlineMd";
 
@@ -40,6 +42,7 @@ export function BitCheckRunner({ questions, topics }: { questions: BitCheckQuest
   const [answers, setAnswers] = useState<number[]>([]);
   const step = answers.length;
   const finished = started && step === questions.length;
+  const focusRef = useMoveFocus(started ? step : -1);
 
   function answer(option: number) {
     const next = [...answers, option];
@@ -52,7 +55,7 @@ export function BitCheckRunner({ questions, topics }: { questions: BitCheckQuest
 
   if (!started) {
     return (
-      <div className="card flex max-w-[640px] flex-col gap-4">
+      <div ref={focusRef} tabIndex={-1} className="card flex max-w-[640px] flex-col gap-4">
         <span className="label text-accent-ink">{questions.length} perguntas · ≈ 5 min</span>
         <p className="m-0 text-[17px] leading-[1.6]">
           As perguntas ficam mais difíceis aos poucos, do A1 ao B2. Responda sem consultar: não existe nota ruim, só
@@ -78,10 +81,10 @@ export function BitCheckRunner({ questions, topics }: { questions: BitCheckQuest
     let suggested = topics.filter((t) => t.level === target);
     if (suggested.length === 0) suggested = topics;
     return (
-      <div className="flex max-w-[760px] flex-col gap-6">
-        <div className="card bg-ink border-ink text-bg flex flex-col gap-3">
+      <div key="resultado" className="flex max-w-[760px] flex-col gap-6">
+        <div ref={focusRef} tabIndex={-1} className="card night flex flex-col gap-3">
           <span className="label text-accent-on-dark">Seu nível sugerido</span>
-          <span className="font-display text-[56px] leading-none font-bold">
+          <span className="text-[56px] leading-none font-bold">
             {level === "pre-A1" ? "Iniciante" : level}
           </span>
           <p className="text-on-dark m-0">{LEVEL_TEXT[level]}</p>
@@ -94,10 +97,12 @@ export function BitCheckRunner({ questions, topics }: { questions: BitCheckQuest
           {suggested.map((t) => (
             <Link key={t.id} href={t.href} className="card hover:border-ink flex items-center justify-between gap-3 p-5">
               <span className="flex flex-col">
-                <span className="font-display text-xl font-bold">{t.title}</span>
+                <span className="text-xl font-bold">
+                  <InlineMd text={t.title} />
+                </span>
                 <span className="text-muted text-sm">{t.area}</span>
               </span>
-              <span className="label bg-ink rounded-md px-2 py-[5px] text-[11px] text-white">{t.level}</span>
+              <span className="tag">{t.level}</span>
             </Link>
           ))}
         </div>
@@ -127,18 +132,18 @@ export function BitCheckRunner({ questions, topics }: { questions: BitCheckQuest
         <span className="label text-muted">
           Pergunta {step + 1} de {questions.length}
         </span>
-        <p className="font-display m-0 text-[26px] font-bold" aria-live="polite">
+        <p id="bitcheck-pergunta" ref={focusRef} tabIndex={-1} className="m-0 text-[26px] font-bold">
           <InlineMd text={q.question} />
         </p>
-        <div className="flex flex-col gap-2">
+        <div className="flex flex-col gap-2" role="group" aria-labelledby="bitcheck-pergunta">
           {q.options.map((opt, oi) => (
             <button
               key={`${step}-${oi}`}
               type="button"
-              className="pressable border-line-strong bg-surface hover:border-ink min-h-12 rounded-[10px] border px-4 py-3 text-left"
+              className="pressable border-line-strong bg-surface hover:border-ink min-h-12 rounded-lg border px-4 py-3 text-left"
               onClick={() => answer(oi)}
             >
-              <InlineMd text={opt} />
+              <InlineMd text={opt} likelyEnglish={isEnglish(q.options.join(" | "), true)} />
             </button>
           ))}
         </div>

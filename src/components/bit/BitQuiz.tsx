@@ -1,8 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useState } from "react";
+import { isEnglish } from "@/lib/lang";
 import { saveQuizScore, useProgress } from "@/lib/progress";
 import type { QuizQuestion } from "@/lib/types";
+import { useMoveFocus } from "@/lib/useMoveFocus";
 import { InlineMd } from "../InlineMd";
 
 type Props = {
@@ -19,6 +21,9 @@ type Props = {
 export function BitQuiz({ questions, scoreKey, label = "BitQuiz", sources, onFinish }: Props) {
   const best = useProgress().quizScores[scoreKey];
   const [answers, setAnswers] = useState<(number | null)[]>(() => questions.map(() => null));
+  const [round, setRound] = useState(0);
+  const focusRef = useMoveFocus(round);
+  const id = useId();
   const answered = answers.filter((a) => a !== null).length;
   const correct = answers.filter((a, i) => a === questions[i].answer).length;
   const finished = answered === questions.length;
@@ -41,14 +46,20 @@ export function BitQuiz({ questions, scoreKey, label = "BitQuiz", sources, onFin
     <div className="flex flex-col gap-3">
       {questions.map((q, qi) => {
         const chosen = answers[qi];
+        const englishOptions = isEnglish(q.options.join(" | "), true);
         return (
-          <fieldset key={qi} className="bg-surface border-line m-0 flex flex-col gap-3 rounded-[10px] border p-[18px]">
-            <legend className="sr-only">Pergunta {qi + 1}</legend>
-            <span className="label text-accent-ink text-[11px]">
+          <fieldset
+            key={qi}
+            ref={qi === 0 ? focusRef : undefined}
+            tabIndex={-1}
+            aria-labelledby={`${id}-n${qi} ${id}-q${qi}`}
+            className="bg-surface border-line m-0 flex flex-col gap-3 rounded-lg border p-[18px]"
+          >
+            <span id={`${id}-n${qi}`} className="label text-accent-ink">
               {label} · {qi + 1}/{questions.length}
               {sources?.[qi] ? <span className="text-muted"> · {sources[qi]}</span> : null}
             </span>
-            <span className="font-semibold">
+            <span id={`${id}-q${qi}`} className="font-semibold">
               <InlineMd text={q.question} />
             </span>
             <div className="flex flex-wrap gap-2">
@@ -56,7 +67,7 @@ export function BitQuiz({ questions, scoreKey, label = "BitQuiz", sources, onFin
                 const isAnswer = oi === q.answer;
                 const isChosen = chosen === oi;
                 let cls = "border-line-strong bg-surface";
-                if (chosen !== null && isAnswer) cls = "border-ink bg-accent font-semibold border-2";
+                if (chosen !== null && isAnswer) cls = "border-ink bg-accent text-on-accent font-semibold border-2";
                 else if (isChosen) cls = "border-error text-error border-2 line-through";
                 return (
                   <button
@@ -66,7 +77,9 @@ export function BitQuiz({ questions, scoreKey, label = "BitQuiz", sources, onFin
                     onClick={() => choose(qi, oi)}
                     aria-disabled={chosen !== null}
                   >
-                    <InlineMd text={opt} />
+                    <InlineMd text={opt} likelyEnglish={englishOptions} />
+                    {chosen !== null && isAnswer && <span className="sr-only"> (resposta certa)</span>}
+                    {isChosen && !isAnswer && <span className="sr-only"> (sua resposta, errada)</span>}
                   </button>
                 );
               })}
@@ -76,7 +89,7 @@ export function BitQuiz({ questions, scoreKey, label = "BitQuiz", sources, onFin
                 <strong className={chosen === q.answer ? "text-ok" : "text-error"}>
                   {chosen === q.answer ? "Correto!" : "Quase."}
                 </strong>{" "}
-                {q.explanation ? <InlineMd text={q.explanation} /> : chosen !== q.answer ? `Resposta: ${q.options[q.answer]}.` : null}
+                {q.explanation ? <InlineMd text={q.explanation} /> : chosen !== q.answer ? <>Resposta: <InlineMd text={q.options[q.answer]} likelyEnglish={englishOptions} />.</> : null}
               </p>
             )}
           </fieldset>
@@ -91,7 +104,10 @@ export function BitQuiz({ questions, scoreKey, label = "BitQuiz", sources, onFin
               </strong>{" "}
               corretas ({percent}%)
             </span>
-            <button type="button" className="btn-outline" onClick={() => setAnswers(questions.map(() => null))}>
+            <button type="button" className="btn-outline" onClick={() => {
+                setAnswers(questions.map(() => null));
+                setRound((r) => r + 1);
+              }}>
               Refazer
             </button>
           </>

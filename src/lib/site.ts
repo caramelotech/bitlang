@@ -2,10 +2,13 @@ export const SITE = {
   name: "BitLang",
   tagline: "Small bits. Big knowledge.",
   description:
-    "Plataforma open source de aprendizado de inglês em pequenas unidades: Bits, FlashBits, BitQuiz e revisão espaçada.",
+    "Aprenda inglês em partes curtas, com flashcards, testes rápidos e revisão espaçada. Open source e sem login.",
   repo: "https://github.com/caramelotech/bitlang",
   org: "https://caramelotech.com.br",
 } as const;
+
+/** Chave do localStorage com o tema escolhido: "claro" ou "escuro". Sem valor, segue o sistema. */
+export const THEME_KEY = "bitlang:tema";
 
 /** Subcaminho do deploy (ex.: "/bitlang" no GitHub Pages). Vazio no dev local. */
 export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";

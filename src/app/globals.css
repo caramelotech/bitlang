@@ -1,28 +1,54 @@
 @import "tailwindcss";
+@import "./tokens.css";
+@import "./familia.css";
 
-/* Tokens do design (docs/design.md) */
+/* Tema pelo sistema ou pela escolha da pessoa (data-tema no <html>, ver ThemeToggle) */
+@custom-variant dark {
+  &:where([data-tema="escuro"] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-tema="claro"]) *) {
+      @slot;
+    }
+  }
+}
+
+/* Papéis usados nos componentes (docs/design.md). As cores saem do manual: base neutra e destaque
+   da família em familia.css (data-projeto="bitlang" no <html>), erro e sucesso em tokens.css. */
 @theme {
-  --color-bg: #f5f5f2;
-  --color-surface: #ffffff;
-  --color-ink: #121417;
-  --color-ink-2: #3b4047;
-  --color-muted: #555b63;
-  --color-line: #e2e2dc;
-  --color-line-soft: #eeeee8;
-  --color-line-strong: #cfcfc8;
-  --color-accent: #d98a3d;
-  --color-accent-ink: #9a5512;
-  --color-accent-on-dark: #e39a4f;
-  --color-on-dark: #c9ccd1;
-  --color-dark-line: #2a2e34;
-  --color-ok: #2f7d4f;
-  --color-error: #b3261e;
+  --color-bg: var(--ct-fundo);
+  --color-surface: var(--ct-superficie);
+  --color-ink: var(--ct-texto);
+  --color-ink-2: light-dark(#393836, #efeeeb);
+  --color-ink-hover: light-dark(#393836, #e2e0da);
+  --color-muted: var(--ct-texto-suave);
+  --color-line: var(--ct-linha);
+  --color-line-strong: var(--ct-borda-campo);
+  --color-link: var(--ct-link);
+  --color-accent: var(--ct-acao);
+  --color-accent-hover: #ffbc3d; /* hover do botão principal no manual */
+  --color-on-accent: var(--ct-sobre-acao);
+  --color-accent-soft: var(--ct-destaque-suave);
+  --color-accent-ink: var(--ct-link);
+  /* Cor de apoio (mar): nunca em ação nem progresso. O tom suave vem de familia.css */
+  --color-support: light-dark(var(--ct-mar), var(--ct-mar-claro));
+  --color-support-soft: light-dark(#e1eaea, #2f3d3e);
+  --color-ok: var(--ct-sucesso);
+  --color-error: var(--ct-erro);
 
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+  /* Blocos escuros: continuam escuros nos dois temas */
+  --color-night: light-dark(#1e1d1b, #232322);
+  --color-night-hover: #393836;
+  --color-on-night: #fefdfb;
+  --color-on-dark: #b0ada7;
+  --color-accent-on-dark: var(--ct-caramelo);
+  --color-dark-line: #393836;
 
-  --radius-card: 14px;
+  --font-sans: var(--font-plex-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, Consolas, monospace;
+
+  --radius-card: 12px;
 
   /* Curva padrão de entrada e resposta (substitui o ease-out do Tailwind) */
   --ease-out: cubic-bezier(0.2, 0, 0, 1);
@@ -44,19 +70,27 @@ body {
   font-family: var(--font-sans);
 }
 
-a:hover {
-  color: var(--color-accent-ink);
-}
-
 /* Em @layer base para não sobrescrever as transições e o foco das utilidades (btn, card) */
 @layer base {
+  h1,
+  h2 {
+    text-wrap: balance;
+  }
   a {
     transition: color var(--duration-fast) var(--ease-out);
   }
+  /* Cards inteiros clicáveis mudam a borda, não o texto */
+  a:not(.card):hover {
+    color: var(--color-accent-ink);
+  }
+  .night a:not(.card):hover {
+    color: var(--color-accent-on-dark);
+  }
   /* Foco visível em todo controle, não só nos .btn */
   a:focus-visible,
-  button:focus-visible {
-    outline: 2px solid var(--color-ink);
+  button:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 3px solid var(--foco, var(--color-accent-ink));
     outline-offset: 2px;
   }
 }
@@ -65,16 +99,16 @@ a:hover {
   @apply mx-auto box-border w-full max-w-[1200px] px-4 sm:px-8;
 }
 @utility label {
-  @apply font-mono text-xs font-semibold tracking-[0.08em] uppercase;
+  @apply font-mono text-[13px] font-medium;
 }
 @utility h2 {
-  @apply font-display m-0 text-[32px] leading-[1.08] font-bold tracking-[-0.02em] sm:text-[44px];
+  @apply m-0 text-[28px] leading-[1.15] font-bold tracking-[-0.01em] sm:text-[32px];
 }
 @utility card {
-  @apply rounded-card border-line bg-surface box-border border p-6 transition-[border-color,background-color,color] duration-150 ease-out;
+  @apply rounded-card bg-surface border-line box-border border p-6 transition-[border-color,background-color,color] duration-150 ease-out;
 }
 @utility btn {
-  @apply focus-visible:outline-ink inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-[10px] px-[18px] py-3 text-[15px] font-semibold transition-[color,background-color,border-color,scale] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-50;
+  @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-lg border-2 border-transparent px-[18px] py-3 text-[15px] font-semibold transition-[color,background-color,border-color,scale] duration-150 ease-out active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-50 aria-disabled:cursor-not-allowed aria-disabled:opacity-50;
 }
 
 /* Entrada curta de algo que acabou de aparecer (ex.: "Bit concluído" + Próximo) */
@@ -97,38 +131,46 @@ a:hover {
   }
   /* sem zoom no clique; a troca de cor continua */
   .btn,
-  .btn-dark,
+  .btn-secondary,
   .btn-accent,
   .btn-outline,
   .pressable {
     scale: none !important;
   }
 }
-@utility btn-dark {
-  @apply btn bg-ink hover:bg-ink-2 text-white hover:text-white;
+@utility btn-secondary {
+  @apply btn bg-ink text-bg hover:bg-ink-hover hover:text-bg;
 }
 @utility btn-accent {
-  @apply btn bg-accent text-ink hover:text-ink hover:brightness-95;
+  @apply btn bg-accent text-on-accent hover:text-on-accent hover:bg-accent-hover;
 }
 @utility btn-outline {
-  @apply btn border-ink text-ink border bg-transparent hover:bg-white;
+  @apply btn border-line-strong text-ink hover:bg-surface hover:text-ink bg-transparent;
 }
 @utility bit {
-  @apply block size-[22px] rounded-[5px];
+  @apply block size-[22px] rounded;
+}
+/* Etiqueta curta, como o nível A1 */
+@utility tag {
+  @apply text-accent-ink bg-accent-soft rounded border border-transparent px-2 py-1.5 font-mono text-[13px] leading-none font-medium;
+}
+@utility night {
+  @apply bg-night text-on-night border-dark-line;
+  --foco: var(--color-accent-on-dark);
 }
 
 /* Corpo dos Bits (Markdown renderizado) */
 .prose-bit {
-  @apply text-ink-2 text-[16.5px] leading-[1.65];
+  @apply text-ink-2 text-base leading-[1.6];
 }
 .prose-bit > * + * {
   @apply mt-4;
 }
 .prose-bit h2 {
-  @apply font-display text-ink mt-8 text-2xl font-bold tracking-[-0.01em];
+  @apply text-ink mt-8 text-2xl font-bold tracking-[-0.01em];
 }
 .prose-bit h3 {
-  @apply font-display text-ink mt-6 text-xl font-bold;
+  @apply text-ink mt-6 text-xl font-bold;
 }
 .prose-bit strong {
   @apply text-ink font-semibold;
@@ -142,23 +184,26 @@ a:hover {
 .prose-bit code {
   @apply bg-surface border-line rounded border px-1.5 py-0.5 font-mono text-[0.9em];
 }
+.prose-bit .table-scroll {
+  @apply bg-surface border-line overflow-x-auto rounded-lg border;
+}
 .prose-bit table {
-  @apply bg-surface border-line block w-full overflow-x-auto rounded-[10px] border text-[15px] sm:table;
+  @apply w-full text-[15px];
   border-collapse: separate;
   border-spacing: 0;
 }
 .prose-bit th {
-  @apply label text-muted border-line border-b px-4 py-3 text-left text-[11px];
+  @apply label text-muted border-line border-b px-4 py-3 text-left;
 }
 .prose-bit td {
-  @apply border-line-soft border-b px-4 py-2.5 align-top;
+  @apply border-line border-b px-4 py-2.5 align-top;
 }
 .prose-bit tr:last-child td {
   @apply border-b-0;
 }
 /* Contorno interno translúcido: funciona sobre qualquer cor da imagem */
 .prose-bit img {
-  @apply rounded-[10px];
+  @apply rounded-lg;
   outline: 1px solid rgb(0 0 0 / 0.1);
   outline-offset: -1px;
 }
@@ -167,7 +212,7 @@ a:hover {
   @apply min-w-20;
 }
 .prose-bit a {
-  @apply text-accent-ink underline;
+  @apply text-link underline;
 }
 
 /* Flashcard flip */

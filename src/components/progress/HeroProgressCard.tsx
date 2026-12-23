@@ -4,6 +4,7 @@ import Link from "next/link";
 import { currentStreak, dueCards, useProgress } from "@/lib/progress";
 import { bitHref, topicHref } from "@/lib/site";
 import type { Topic } from "@/lib/types";
+import { InlineMd } from "../InlineMd";
 import { BitBar } from "./BitBar";
 import { BitList } from "./BitList";
 
@@ -37,41 +38,41 @@ export function HeroProgressCard({ topics }: Props) {
 
   return (
     <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-3.5">
-      <div className="card flex flex-col gap-5 p-7 shadow-[0_20px_40px_-24px_rgba(18,20,23,.25)]">
+      <div className="card flex flex-col gap-5 p-7">
         <div className="flex items-center justify-between gap-3">
           <span className="label text-muted">{topic.moduleLabel}</span>
-          <span className="label bg-ink rounded-md px-2 py-[5px] text-[11px] text-white">{topic.level}</span>
+          <span className="tag">{topic.level}</span>
         </div>
         <div className="flex flex-col gap-1.5">
           <Link
             href={topicHref(topic.area, topic.slug)}
-            className="font-display text-[34px] font-bold tracking-[-0.02em]"
+            className="text-[32px] font-bold tracking-[-0.02em]"
           >
-            {topic.title}
+            <InlineMd text={topic.title} />
           </Link>
         </div>
         <BitBar bits={topic.bits} showCount linked />
         <BitList bits={topic.bits} compact />
         {next ? (
-          <Link href={bitHref(next.id)} className="btn-dark">
+          <Link href={bitHref(next.id)} className="btn-secondary">
             {latest ? "Continuar" : "Começar"} Bit {String(nextIndex).padStart(2, "0")}
           </Link>
         ) : (
-          <Link href={`${topicHref(topic.area, topic.slug)}test/`} className="btn-dark">
+          <Link href={`${topicHref(topic.area, topic.slug)}test/`} className="btn-secondary">
             Fazer o BitTest
           </Link>
         )}
       </div>
       <div className="flex flex-wrap gap-3.5">
         <div className="card flex-[1_1_140px] px-[18px] py-4">
-          <span className="label text-muted text-[11px]">BitStreak</span>
-          <div className="font-display text-[26px] font-bold">
+          <span className="label text-muted">BitStreak</span>
+          <div className="text-[26px] font-bold">
             {streak} {streak === 1 ? "dia" : "dias"}
           </div>
         </div>
         <Link href="/recall/" className="card flex-[1_1_140px] px-[18px] py-4">
-          <span className="label text-muted text-[11px]">BitRecall</span>
-          <div className="font-display text-[26px] font-bold">
+          <span className="label text-muted">BitRecall</span>
+          <div className="text-[26px] font-bold">
             {due} {due === 1 ? "revisão" : "revisões"}
           </div>
         </Link>

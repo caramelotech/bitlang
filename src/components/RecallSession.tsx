@@ -5,6 +5,7 @@ import { useState } from "react";
 import { dueCards, LEITNER_INTERVALS, reviewCard, today, useProgress } from "@/lib/progress";
 import { bitHref } from "@/lib/site";
 import type { Flashcard } from "@/lib/types";
+import { useMoveFocus } from "@/lib/useMoveFocus";
 import { InlineMd } from "./InlineMd";
 
 type Card = Flashcard & { bitId: string; bitTitle: string };
@@ -15,6 +16,8 @@ export function RecallSession({ cards }: { cards: Record<string, Card> }) {
   const [queue, setQueue] = useState<string[] | null>(null);
   const [pos, setPos] = useState(0);
   const [revealed, setRevealed] = useState(false);
+
+  const focusRef = useMoveFocus(queue ? `${pos}-${revealed}` : "");
 
   const known = Object.keys(progress.recall).filter((id) => cards[id]);
   const due = dueCards(progress).filter((id) => cards[id]);
@@ -35,18 +38,20 @@ export function RecallSession({ cards }: { cards: Record<string, Card> }) {
     return (
       <div className="flex max-w-[560px] flex-col gap-4">
         <span className="label text-muted">
-          {pos + 1} de {queue.length} · <Link href={bitHref(card.bitId)}>{card.bitTitle}</Link>
+          {pos + 1} de {queue.length} · <Link href={bitHref(card.bitId)}>
+            <InlineMd text={card.bitTitle} />
+          </Link>
         </span>
         <div className="card flex min-h-[220px] flex-col justify-between gap-6 p-7">
-          <p className="font-display m-0 text-[28px] font-bold">
+          <p ref={revealed ? undefined : focusRef} tabIndex={-1} className="m-0 text-[28px] font-bold">
             <InlineMd text={card.front} />
           </p>
           {revealed ? (
-            <p className="border-line text-ink-2 m-0 border-t pt-4 text-xl" aria-live="polite">
-              <InlineMd text={card.back} />
+            <p ref={focusRef} tabIndex={-1} className="border-line text-ink-2 m-0 border-t pt-4 text-xl">
+              <InlineMd text={card.back} likelyEnglish />
             </p>
           ) : (
-            <button type="button" className="btn-dark self-start" onClick={() => setRevealed(true)}>
+            <button type="button" className="btn-secondary self-start" onClick={() => setRevealed(true)}>
               Mostrar resposta
             </button>
           )}
@@ -67,9 +72,13 @@ export function RecallSession({ cards }: { cards: Record<string, Card> }) {
 
   return (
     <div className="flex max-w-[760px] flex-col gap-6">
-      {queue && <p className="label text-accent-ink m-0">Sessão concluída: {queue.length} cards revisados.</p>}
+      {queue && (
+        <p ref={focusRef} tabIndex={-1} className="label text-accent-ink m-0">
+          Sessão concluída: {queue.length} {queue.length === 1 ? "card revisado" : "cards revisados"}.
+        </p>
+      )}
       <div className="card flex flex-col gap-4">
-        <span className="font-display text-[40px] leading-none font-bold">
+        <span className="text-[40px] leading-none font-bold">
           {due.length} {due.length === 1 ? "card para hoje" : "cards para hoje"}
         </span>
         {known.length === 0 ? (
@@ -93,7 +102,7 @@ export function RecallSession({ cards }: { cards: Record<string, Card> }) {
             Começar revisão
           </button>
         ) : (
-          <Link href="/library/" className="btn-dark self-start">
+          <Link href="/library/" className="btn-secondary self-start">
             Estudar um Bit
           </Link>
         )}
@@ -104,8 +113,8 @@ export function RecallSession({ cards }: { cards: Record<string, Card> }) {
           <div className="grid grid-cols-5 gap-2">
             {boxes.map((n, i) => (
               <div key={i} className="card flex flex-col items-start gap-1 p-3 sm:p-4">
-                <span className="label text-muted text-[10.5px]">Caixa {i + 1}</span>
-                <span className="font-display text-2xl font-bold">{n}</span>
+                <span className="label text-muted">Caixa {i + 1}</span>
+                <span className="text-2xl font-bold">{n}</span>
                 <span className="text-muted text-xs">a cada {LEITNER_INTERVALS[i]}d</span>
               </div>
             ))}

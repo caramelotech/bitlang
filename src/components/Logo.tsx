@@ -13,9 +13,9 @@ export function LogoMark({ size = 10 }: { size?: number }) {
 
 export function Logo() {
   return (
-    <Link href="/" className="flex items-center gap-2.5 hover:text-ink">
+    <Link href="/" className="flex min-h-11 items-center gap-2.5 hover:text-ink">
       <LogoMark />
-      <span className="font-display text-[22px] font-bold tracking-[-0.02em]">BitLang</span>
+      <span className="text-[22px] font-bold tracking-[-0.02em]">BitLang</span>
     </Link>
   );
 }

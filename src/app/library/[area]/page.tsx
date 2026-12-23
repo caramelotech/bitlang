@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { InlineMd } from "@/components/InlineMd";
 import { notFound } from "next/navigation";
 import { PageHeader } from "@/components/PageHeader";
 import { BitBar } from "@/components/progress/BitBar";
@@ -47,10 +48,12 @@ export default async function AreaPage({ params }: PageProps<"/library/[area]">)
               <Link key={t.id} href={topicHref(t.area, t.slug)} className="card hover:border-ink flex flex-col gap-4">
                 <div className="flex items-center justify-between gap-3">
                   <span className="label text-muted">BitPack · {t.bits.length} Bits</span>
-                  <span className="label bg-ink rounded-md px-2 py-[5px] text-[11px] text-white">{t.level}</span>
+                  <span className="tag">{t.level}</span>
                 </div>
                 <div className="flex flex-col gap-1.5">
-                  <span className="font-display text-[26px] font-bold tracking-[-0.02em]">{t.title}</span>
+                  <span className="text-[26px] font-bold tracking-[-0.02em]">
+                    <InlineMd text={t.title} />
+                  </span>
                   <span className="text-ink-2">{t.description}</span>
                 </div>
                 <BitBar bits={t.bits} height={14} showCount />

@@ -12,7 +12,7 @@ export function AreaGrid({
       {areas.map((a) => {
         const soon = a.topicCount === 0;
         const base = a.featured
-          ? "bg-ink border-ink text-bg hover:text-bg"
+          ? "night hover:text-on-night"
           : tone === "bg"
             ? "bg-bg"
             : "bg-surface";
@@ -20,16 +20,16 @@ export function AreaGrid({
           <Link
             key={a.slug}
             href={`/library/${a.slug}/`}
-            className={`card flex flex-col gap-1.5 p-5 ${base} ${a.featured ? "hover:bg-ink-2" : "hover:border-ink"}`}
+            className={`card flex flex-col gap-1.5 p-5 ${base} ${a.featured ? "hover:bg-night-hover" : "hover:border-ink"}`}
           >
             <span className="flex items-center justify-between gap-2">
-              <span className="font-display text-xl font-bold">{a.title}</span>
+              <span lang="en" className="text-xl font-bold">{a.title}</span>
               {a.featured ? (
-                <span className="label bg-accent text-ink rounded-[5px] px-1.5 py-1 text-[10.5px]">Destaque</span>
+                <span className="label bg-accent text-on-accent rounded px-1.5 py-0.5">Destaque</span>
               ) : soon ? (
-                <span className="label text-muted text-[10.5px]">Em breve</span>
+                <span className="label text-muted">Em breve</span>
               ) : (
-                <span className="label text-accent-ink text-[10.5px]">
+                <span className="label text-accent-ink">
                   {a.topicCount} {a.topicCount === 1 ? "tópico" : "tópicos"}
                 </span>
               )}

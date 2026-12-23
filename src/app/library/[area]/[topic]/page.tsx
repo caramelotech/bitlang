@@ -46,9 +46,9 @@ export default async function TopicPage({ params }: PageProps<"/library/[area]/[
           <BitList bits={topic.bits} />
         </div>
         <aside className="flex min-w-0 flex-[1_1_280px] flex-col gap-4">
-          <div className="card bg-ink border-ink text-bg flex flex-col gap-3">
+          <div className="card night flex flex-col gap-3">
             <span className="label text-accent-on-dark">BitTest</span>
-            <p className="font-display m-0 text-[22px] font-bold">Avalie o tópico inteiro</p>
+            <p className="m-0 text-[22px] font-bold">Avalie o tópico inteiro</p>
             <p className="text-on-dark m-0 text-[15px]">
               {questionCount} perguntas reunindo os quizzes de todos os Bits deste BitPack.
             </p>
