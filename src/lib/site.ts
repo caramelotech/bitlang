@@ -11,7 +11,7 @@ export const SITE = {
 export const THEME_KEY = "bitlang:tema";
 
 /** Subcaminho do deploy (ex.: "/bitlang" no GitHub Pages). Vazio no dev local. */
-export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 /**
  * Prefixa caminhos absolutos de arquivos em public/ com o BASE_PATH.

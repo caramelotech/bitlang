@@ -6,7 +6,6 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   // Para publicar em subcaminho (ex.: GitHub Pages em /bitlang), defina NEXT_PUBLIC_BASE_PATH.
   basePath: process.env.NEXT_PUBLIC_BASE_PATH || undefined,
-  images: { unoptimized: true },
   turbopack: {
     rules: {
       "*.css": {

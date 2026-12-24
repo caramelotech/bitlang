@@ -4,7 +4,7 @@ import { useState } from "react";
 import type { Flashcard } from "@/lib/types";
 import { InlineMd } from "../InlineMd";
 
-export function FlashCard({ card, label = "FlashBit" }: { card: Flashcard; label?: string }) {
+export function FlashCard({ card }: { card: Flashcard }) {
   const [flipped, setFlipped] = useState(false);
   // detail === 0: clique gerado pelo teclado (Enter/Espaço) -> vira sem animação
   const [instant, setInstant] = useState(false);
@@ -23,7 +23,7 @@ export function FlashCard({ card, label = "FlashBit" }: { card: Flashcard; label
             aria-hidden={flipped}
             className="flip-face night border col-start-1 row-start-1 flex flex-col justify-between gap-3 rounded-lg p-[18px]"
           >
-            <span className="label text-accent-on-dark">{label}</span>
+            <span className="label text-accent-on-dark">FlashBit</span>
             <span className="text-xl">
               <InlineMd text={card.front} />
             </span>

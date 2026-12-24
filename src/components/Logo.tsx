@@ -1,11 +1,11 @@
 import Link from "next/link";
 
-export function LogoMark({ size = 10 }: { size?: number }) {
+function LogoMark() {
   const cells = ["bg-accent", "bg-ink", "bg-ink", "bg-accent"];
   return (
     <span className="grid grid-cols-2 gap-[3px]" aria-hidden="true">
       {cells.map((c, i) => (
-        <i key={i} className={`${c} block rounded-[2px]`} style={{ width: size, height: size }} />
+        <i key={i} className={`${c} block size-[10px] rounded-[2px]`} />
       ))}
     </span>
   );

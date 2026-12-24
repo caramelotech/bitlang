@@ -6,9 +6,9 @@ import type { Level } from "./types";
 /** Caixas do Leitner: índice = caixa - 1, valor = dias até a próxima revisão. */
 export const LEITNER_INTERVALS = [1, 2, 4, 8, 16] as const;
 
-export type RecallCard = { box: number; due: string };
+type RecallCard = { box: number; due: string };
 
-export type ProgressState = {
+type ProgressState = {
   version: 1;
   /** bitId -> data ISO da conclusão */
   completedBits: Record<string, string>;

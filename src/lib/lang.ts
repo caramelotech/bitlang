@@ -1,5 +1,5 @@
 /** Trecho de texto com o idioma: `en` recebe lang="en"; o resto herda o pt-BR da página. */
-export type LangPart = { text: string; en: boolean };
+type LangPart = { text: string; en: boolean };
 
 // Palavras que existem nas duas línguas (a, as, do, no, me, for, come, era...) ficam fora das duas listas.
 const PT_WORD =
